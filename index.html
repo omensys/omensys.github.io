@@ -1,132 +1,584 @@
-﻿<!doctype html>
+<!DOCTYPE html>
 <html lang="pt-BR">
 <head>
-  <meta charset="utf-8" />
-  <meta name="viewport" content="width=device-width,initial-scale=1" />
-  <meta name="theme-color" content="#0D0A1A" />
-  <meta name="description" content="Omen â€” EstÃºdio de sites para pequenos negÃ³cios. Seu site no ar rÃ¡pido, testado no celular e seguro." />
-  <title>Omen â€” Seu site no ar. Testado no celular.</title>
-  <link rel="icon" href="./avatar-escuro.png" />
-  <link rel="preconnect" href="https://fonts.googleapis.com" />
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet" />
-  <link rel="stylesheet" href="./style.css" />
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
+  <meta name="theme-color" content="#0D0A1A">
+  <meta name="description" content="Omen — Sites rápidos e profissionais para negócios locais. Você vê a prévia pronta no celular antes de pagar.">
+  <title>Omen — Sites que transformam visitas em conversas no WhatsApp</title>
+  <link rel="icon" href="./assets/avatar-escuro.png">
+  <link rel="apple-touch-icon" href="./assets/avatar-escuro.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <header class="nav">
-    <a class="brand" href="#topo" aria-label="Omen â€” InÃ­cio">
-      <img src="./logo-escuro.png" alt="Omen" />
-    </a>
-    <nav class="nav-links" aria-label="NavegaÃ§Ã£o principal">
-      <a href="#servicos">ServiÃ§os</a>
-      <a href="#como-funciona">Como funciona</a>
-      <a href="#contato" class="btn btn-sm">Pedir prÃ©via grÃ¡tis</a>
-    </nav>
+  <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <header class="site-header" role="banner">
+    <div class="container header-inner">
+      <a href="#topo" class="brand" aria-label="Omen — Início">
+        <img src="./assets/logo-escuro.png" alt="Omen" class="logo-img" width="69" height="30">
+      </a>
+
+      <button
+        type="button"
+        class="nav-toggle"
+        aria-expanded="false"
+        aria-controls="nav-drawer"
+        aria-label="Abrir menu"
+      >
+        <span class="nav-toggle-bars" aria-hidden="true"></span>
+      </button>
+
+      <nav id="nav-drawer" class="site-nav" aria-label="Navegação principal">
+        <ul class="nav-list">
+          <li><a href="#demos" class="nav-link">Portfólio</a></li>
+          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#como-funciona" class="nav-link">Processo</a></li>
+          <li><a href="#faq" class="nav-link">FAQ</a></li>
+          <li>
+            <a href="#contato" class="btn btn-primary btn-sm nav-cta">Pedir prévia grátis</a>
+          </li>
+        </ul>
+      </nav>
+    </div>
   </header>
 
-  <main id="topo">
-    <section class="hero">
-      <div class="hero-copy">
-        <p class="eyebrow">EstÃºdio de sites para negÃ³cios locais</p>
-        <h1>Seu site no ar.<br />Testado no celular.</h1>
-        <p class="lead">Criamos pÃ¡ginas rÃ¡pidas, limpas e seguras para autÃ´nomos, lojas, clÃ­nicas e comÃ©rcios locais â€” sem dor de cabeÃ§a tÃ©cnica.</p>
-        <div class="cta-row">
-          <a href="#contato" class="btn">Quero ver uma prÃ©via</a>
-          <a href="#servicos" class="btn btn-ghost">Ver pacotes</a>
+  <main id="conteudo-principal">
+    <!-- Hero assimétrico -->
+    <section id="topo" class="hero" aria-labelledby="hero-title">
+      <div class="hero-glow" aria-hidden="true"></div>
+      <div class="container hero-grid">
+        <div class="hero-copy">
+          <div class="status-pill">
+            <span class="status-dot" aria-hidden="true"></span>
+            <span>Estúdio Web · Prévia pronta antes de pagar</span>
+          </div>
+          <h1 id="hero-title" class="hero-title">
+            Sites que fazem seu negócio parecer líder no celular.
+          </h1>
+          <p class="hero-lead">
+            Design sob medida, carregamento leve e caminho direto para o WhatsApp.
+            Sem mensalidade oculta e sem enrolação técnica para quem precisa vender hoje.
+          </p>
+          <div class="hero-actions">
+            <a href="#demos" class="btn btn-primary">
+              <span>Ver demos ao vivo</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+            </a>
+            <a href="#contato" class="btn btn-whatsapp">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
+              <span>Pedir prévia no WhatsApp</span>
+            </a>
+          </div>
+          <dl class="hero-proof">
+            <div class="proof-item">
+              <dt>3 demos</dt>
+              <dd>Navegáveis agora</dd>
+            </div>
+            <div class="proof-item">
+              <dt>2 a 5 dias</dt>
+              <dd>Prazo típico de entrega</dd>
+            </div>
+            <div class="proof-item">
+              <dt>R$ 0</dt>
+              <dd>Hospedagem grátis disponível</dd>
+            </div>
+          </dl>
         </div>
-        <ul class="pillars" aria-label="Pilares da Omen">
-          <li><strong>RÃ¡pido</strong><span>Entrega enxuta</span></li>
-          <li><strong>Mobile</strong><span>Testado no celular</span></li>
-          <li><strong>Seguro</strong><span>Sem surpresas</span></li>
-        </ul>
-      </div>
-      <div class="hero-art">
-        <img src="./banner-escuro.png" alt="Identidade visual da Omen" />
-      </div>
-    </section>
 
-    <section id="servicos" class="section">
-      <h2>ServiÃ§os diretos ao ponto</h2>
-      <p class="section-sub">VocÃª vÃª a prÃ©via pronta no celular antes de fechar. Escolha o formato que cabe no seu momento.</p>
-      <div class="cards">
-        <article class="card">
-          <span class="tag">Mais procurado</span>
-          <h3>PÃ¡gina Express</h3>
-          <p class="price">A partir de <strong>R$ 99</strong></p>
-          <p>PÃ¡gina Ãºnica profissional com seus serviÃ§os, horÃ¡rios, mapa e botÃ£o direto para o WhatsApp.</p>
-          <ul>
-            <li>Visual feito para o seu negÃ³cio</li>
-            <li>Funciona rÃ¡pido em qualquer celular</li>
-            <li>Link pronto para pÃ´r na bio</li>
-          </ul>
-          <a href="#contato" class="btn btn-ghost btn-full">Pedir PÃ¡gina Express</a>
-        </article>
-
-        <article class="card">
-          <h3>RevisÃ£o Mobile</h3>
-          <p class="price">A partir de <strong>R$ 120</strong></p>
-          <p>JÃ¡ tem site, mas estÃ¡ lento ou desalinhado no celular? Ajustamos layout, botÃµes e carregamento.</p>
-          <ul>
-            <li>CorreÃ§Ã£o de tela quebrada no celular</li>
-            <li>BotÃµes e formulÃ¡rio testados</li>
-            <li>Lista clara do que foi corrigido</li>
-          </ul>
-          <a href="#contato" class="btn btn-ghost btn-full">Quero revisar meu site</a>
-        </article>
-
-        <article class="card">
-          <h3>Site Institucional Local</h3>
-          <p class="price">Sob consulta</p>
-          <p>Estrutura completa para clÃ­nicas, oficinas, lojas e prestadores que precisam passar mais autoridade.</p>
-          <ul>
-            <li>MÃºltiplas seÃ§Ãµes e prova social</li>
-            <li>FormulÃ¡rio e WhatsApp integrados</li>
-            <li>PÃ³s-venda e ajustes iniciais</li>
-          </ul>
-          <a href="#contato" class="btn btn-ghost btn-full">Solicitar orÃ§amento</a>
-        </article>
+        <div class="hero-visual">
+          <div class="device-frame">
+            <div class="device-bar" aria-hidden="true">
+              <span class="device-dots"><i></i><i></i><i></i></span>
+              <span class="device-url">omen.studio/previa</span>
+            </div>
+            <div class="device-screen">
+              <img
+                src="./assets/banner-escuro.png"
+                alt="Identidade visual do estúdio Omen"
+                width="1200"
+                height="400"
+                loading="eager"
+                decoding="async"
+              >
+            </div>
+          </div>
+          <div class="spec-grid">
+            <div class="spec-chip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+              <div>
+                <strong>Mobile-first</strong>
+                <span>Sem cortes nem zoom</span>
+              </div>
+            </div>
+            <div class="spec-chip">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+              <div>
+                <strong>WhatsApp direto</strong>
+                <span>Mensagem já preenchida</span>
+              </div>
+            </div>
+          </div>
+        </div>
       </div>
     </section>
 
-    <section id="como-funciona" class="section alt">
-      <h2>Como funciona</h2>
-      <ol class="steps">
-        <li>
-          <span>01</span>
-          <h3>VocÃª conta o bÃ¡sico</h3>
-          <p>Nome do negÃ³cio, o que vocÃª vende e seu WhatsApp. Sem questionÃ¡rio gigante.</p>
-        </li>
-        <li>
-          <span>02</span>
-          <h3>Mostramos a prÃ©via</h3>
-          <p>Montamos uma versÃ£o real para vocÃª abrir e testar direto no seu celular.</p>
-        </li>
-        <li>
-          <span>03</span>
-          <h3>Ajuste final e no ar</h3>
-          <p>Aprovou? Finalizamos os detalhes e entregamos seu link pronto para divulgar.</p>
-        </li>
-      </ol>
+    <!-- Capítulo 1: Problema -> Solução -->
+    <section class="section compare-section" aria-labelledby="compare-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Por que mudar agora</span>
+          <h2 id="compare-title" class="section-title">A primeira impressão acontece no celular em menos de 3 segundos</h2>
+        </header>
+
+        <div class="compare-grid reveal">
+          <article class="compare-card compare-bad">
+            <div class="compare-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
+              <h3>Sem site ou link improvisado</h3>
+            </div>
+            <ul class="compare-list">
+              <li>Cliente cai no Instagram e não acha endereço, horário ou preço rápido.</li>
+              <li>Página lenta, cortando nas laterais e com botão difícil de tocar.</li>
+              <li>Pessoa pergunta no direct, espera resposta e fecha com o concorrente.</li>
+              <li>Aparência genérica que obriga você a brigar só por preço.</li>
+            </ul>
+          </article>
+
+          <article class="compare-card compare-good">
+            <div class="compare-head">
+              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
+              <h3>Com a Omen</h3>
+            </div>
+            <ul class="compare-list">
+              <li>Tudo claro na primeira tela: o que você faz, diferenciais e contato.</li>
+              <li>Layout pensado para o polegar no celular, carregamento enxuto e limpo.</li>
+              <li>Botão e formulário levam o lead com a mensagem pronta direto ao WhatsApp.</li>
+              <li>Visual exclusivo para o seu nicho — e prévia aprovada antes do pagamento.</li>
+            </ul>
+          </article>
+        </div>
+      </div>
     </section>
 
-    <section id="contato" class="section contact">
-      <div class="contact-box">
-        <img src="./avatar-escuro.png" alt="SÃ­mbolo Omen" class="contact-mark" />
-        <h2>Quer ver seu negÃ³cio com uma pÃ¡gina profissional?</h2>
-        <p>Mande uma mensagem com o nome do seu negÃ³cio e a cidade. Respondemos direto ao ponto.</p>
-        <a
-          class="btn"
-          id="btnWpp"
-          href="https://wa.me/5511952026054?text=Ol%C3%A1%2C%20quero%20ver%20uma%20pr%C3%A9via%20de%20site%20com%20a%20Omen."
-          target="_blank"
-          rel="noopener noreferrer"
-        >Chamar no WhatsApp</a>
+    <!-- Capítulo 2: Portfólio Bento (3 demos reais) -->
+    <section id="demos" class="section section-alt" aria-labelledby="demos-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Portfólio navegável</span>
+          <h2 id="demos-title" class="section-title">3 demos reais, 3 nichos diferentes</h2>
+          <p class="section-subtitle">Abra qualquer projeto abaixo e teste no celular. Cada demo tem identidade visual, ritmo e fluxo próprios.</p>
+        </header>
+
+        <div class="bento-grid reveal">
+          <article class="demo-card demo-featured">
+            <a href="./demos/restaurante.html" class="demo-media-link" aria-label="Abrir demo Brasa &amp; Brioche">
+              <img
+                src="./assets/demo-restaurante.jpg"
+                alt="Ambiente e hambúrguer artesanal da demo Brasa e Brioche"
+                width="1200"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="demo-badge">Cardápio + Pedido WhatsApp</span>
+            </a>
+            <div class="demo-body">
+              <span class="demo-niche">Restaurante · Hamburgueria · Delivery</span>
+              <h3>Brasa &amp; Brioche</h3>
+              <p>Cardápio organizado por abas, seleção rápida de itens com resumo automático e pedido enviado pronto no WhatsApp — sem pagar comissão de aplicativo.</p>
+              <a href="./demos/restaurante.html" class="demo-cta">
+                <span>Navegar na demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="demo-card">
+            <a href="./demos/estetica.html" class="demo-media-link" aria-label="Abrir demo AURA Pele &amp; Bem-Estar">
+              <img
+                src="./assets/demo-estetica.jpg"
+                alt="Recepção serena da clínica estética AURA Pele e Bem-Estar"
+                width="1200"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="demo-badge">Agendamento guiado</span>
+            </a>
+            <div class="demo-body">
+              <span class="demo-niche">Clínica · Estética · Saúde</span>
+              <h3>AURA Pele &amp; Bem-Estar</h3>
+              <p>Catálogo filtrável de procedimentos, bloco de primeira visita, dúvidas frequentes e pré-agendamento por turno no WhatsApp.</p>
+              <a href="./demos/estetica.html" class="demo-cta">
+                <span>Navegar na demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+
+          <article class="demo-card">
+            <a href="./demos/advocacia.html" class="demo-media-link" aria-label="Abrir demo Monteiro &amp; Azevedo">
+              <img
+                src="./assets/demo-advocacia.jpg"
+                alt="Sala executiva da demo Monteiro e Azevedo Advocacia"
+                width="1200"
+                height="750"
+                loading="lazy"
+                decoding="async"
+              >
+              <span class="demo-badge">Autoridade institucional</span>
+            </a>
+            <div class="demo-body">
+              <span class="demo-niche">Advocacia · Consultoria · B2B</span>
+              <h3>Monteiro &amp; Azevedo</h3>
+              <p>Estética sóbria e confiável, áreas de atuação em linguagem simples, FAQ e triagem confidencial direta para o WhatsApp.</p>
+              <a href="./demos/advocacia.html" class="demo-cta">
+                <span>Navegar na demo</span>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
+              </a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo 3: Serviços & Preços Transparentes -->
+    <section id="servicos" class="section" aria-labelledby="servicos-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Pacotes diretos</span>
+          <h2 id="servicos-title" class="section-title">Três ofertas claras, sem pegadinha</h2>
+          <p class="section-subtitle">Escolha o formato ideal para o momento do seu negócio. Você só fecha depois de ver a prévia funcionando.</p>
+        </header>
+
+        <div class="pricing-grid reveal">
+          <article class="price-card price-featured">
+            <span class="price-tag">Mais pedido</span>
+            <h3>Página Express</h3>
+            <p class="price-value"><small>A partir de</small> <strong>R$ 99</strong></p>
+            <p class="price-desc">Página única direta para o WhatsApp com apresentação, serviços, horários e botão fixo sempre acessível no celular.</p>
+            <ul class="price-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Visual sob medida para seu negócio</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Link pronto para bio do Instagram</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>WhatsApp com mensagem já preenchida</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Publicação grátis ou arquivos prontos</span>
+              </li>
+            </ul>
+            <p class="price-time">Prazo típico: 2 a 3 dias úteis</p>
+            <a href="#contato" class="btn btn-primary btn-block" data-select-project="landing-page">Pedir Página Express</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Revisão Mobile</h3>
+            <p class="price-value"><small>A partir de</small> <strong>R$ 120</strong></p>
+            <p class="price-desc">Já tem site, mas está lento ou desalinhado no celular? Ajustamos layout, velocidade, botões e formulário.</p>
+            <ul class="price-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Correção de tela cortando no celular</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Imagens otimizadas e carregamento leve</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Botões e formulário conferidos</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Resumo objetivo do que foi ajustado</span>
+              </li>
+            </ul>
+            <p class="price-time">Prazo típico: 1 a 2 dias úteis</p>
+            <a href="#contato" class="btn btn-secondary btn-block" data-select-project="revisao-mobile">Quero revisar meu site</a>
+          </article>
+
+          <article class="price-card">
+            <h3>Site Institucional Local</h3>
+            <p class="price-value"><small>A partir de</small> <strong>R$ 350</strong></p>
+            <p class="price-desc">Estrutura completa para clínicas, escritórios, oficinas e lojas que precisam transmitir mais autoridade e confiança.</p>
+            <ul class="price-list">
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Até 4 seções completas ou multipágina</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Formulário, WhatsApp, mapa e FAQ</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>Base de SEO local para busca no Google</span>
+              </li>
+              <li>
+                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
+                <span>2 rodadas de ajuste dentro do escopo</span>
+              </li>
+            </ul>
+            <p class="price-time">Prazo típico: 3 a 5 dias úteis</p>
+            <a href="#contato" class="btn btn-secondary btn-block" data-select-project="site-institucional">Solicitar orçamento</a>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- Processo -->
+    <section id="como-funciona" class="section section-alt" aria-labelledby="processo-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Processo simples</span>
+          <h2 id="processo-title" class="section-title">Do contato ao site no ar em 3 passos</h2>
+        </header>
+
+        <ol class="steps-grid reveal">
+          <li class="step-card">
+            <span class="step-num">01</span>
+            <h3>Você passa o básico</h3>
+            <p>Nome do negócio, o que você vende, horários e WhatsApp. Sem formulário gigante nem reunião desnecessária.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">02</span>
+            <h3>Você vê a prévia no celular</h3>
+            <p>Montamos uma versão real para você abrir, rolar e testar todos os botões antes de pagar qualquer valor.</p>
+          </li>
+          <li class="step-card">
+            <span class="step-num">03</span>
+            <h3>Aprovou, vai pro ar</h3>
+            <p>Fazemos o ajuste fino combinado e entregamos o link pronto para colocar na bio do Instagram e no Google.</p>
+          </li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- FAQ -->
+    <section id="faq" class="section" aria-labelledby="faq-title">
+      <div class="container container-narrow">
+        <header class="section-header reveal">
+          <span class="eyebrow">Dúvidas frequentes</span>
+          <h2 id="faq-title" class="section-title">Direto ao ponto antes de fechar</h2>
+        </header>
+
+        <div class="faq-list reveal">
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-1" id="faq-btn-1">
+              <span>Preciso pagar hospedagem mensal?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
+              <p>Não necessariamente. Para páginas estáticas rápidas conseguimos publicar em hospedagem gratuita com HTTPS. Se você quiser domínio próprio (<code>.com.br</code>), paga apenas o registro anual direto no seu nome.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-2" id="faq-btn-2">
+              <span>Como funciona ver a prévia antes de pagar?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
+              <p>Você envia as informações básicas e nós montamos uma primeira versão funcional do seu negócio. Você abre no celular, avalia visual e navegação, e só segue para fechamento se aprovar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-3" id="faq-btn-3">
+              <span>Qual é o prazo real de entrega?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-3" role="region" aria-labelledby="faq-btn-3" hidden>
+              <p>Ajustes mobile saem em 1 a 2 dias úteis, Página Express em 2 a 3 dias úteis e Site Institucional Local em 3 a 5 dias úteis — contados a partir do recebimento das fotos e informações.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-4" id="faq-btn-4">
+              <span>Funciona bem em qualquer celular?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
+              <p>Sim. Todo projeto é construído mobile-first, com botões confortáveis para o toque, imagens leves e navegação fluida em Android e iPhone antes de ir ao ar.</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Capítulo final: Formulário 3 passos -->
+    <section id="contato" class="section section-alt" aria-labelledby="contato-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">Peça sua prévia</span>
+          <h2 id="contato-title" class="section-title">Orçamento rápido em 3 passos</h2>
+          <p class="section-subtitle">Leva menos de 1 minuto. No final você recebe o botão do WhatsApp com a mensagem já montada.</p>
+        </header>
+
+        <div class="lead-form-wrapper reveal">
+          <div class="form-error-global" id="form-error-global" hidden role="alert" aria-live="assertive"></div>
+
+          <form id="lead-form" class="lead-form" novalidate>
+            <div class="form-progress" role="progressbar" aria-valuenow="1" aria-valuemin="1" aria-valuemax="3" aria-label="Progresso do formulário">
+              <div class="form-progress-bar">
+                <div id="form-progress-fill" class="form-progress-fill step-1"></div>
+              </div>
+              <div class="form-progress-steps">
+                <span class="form-progress-step active" data-step="1" aria-current="step">1</span>
+                <span class="form-progress-step" data-step="2">2</span>
+                <span class="form-progress-step" data-step="3">3</span>
+              </div>
+            </div>
+
+            <div class="form-step active" data-step="1" role="group" aria-labelledby="step1-title">
+              <h3 id="step1-title" class="form-step-title">Passo 1 de 3: Tipo de negócio</h3>
+              <fieldset class="form-fieldset">
+                <legend class="visually-hidden">Qual tipo de negócio você tem?</legend>
+                <div class="radio-group" role="radiogroup" aria-label="Tipo de negócio">
+                  <label class="radio-option">
+                    <input type="radio" name="negocio" value="Restaurante ou Hamburgueria" required>
+                    <span class="radio-custom" aria-hidden="true"></span>
+                    <span class="radio-label">Restaurante / Hamburgueria / Delivery</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="negocio" value="Clínica ou Salão de Estética" required>
+                    <span class="radio-custom" aria-hidden="true"></span>
+                    <span class="radio-label">Clínica / Salão de Estética / Beleza</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="negocio" value="Escritório de Advocacia" required>
+                    <span class="radio-custom" aria-hidden="true"></span>
+                    <span class="radio-label">Escritório de Advocacia / Consultoria</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="negocio" value="Outro negócio local" required>
+                    <span class="radio-custom" aria-hidden="true"></span>
+                    <span class="radio-label">Outro negócio local / Profissional autônomo</span>
+                  </label>
+                </div>
+                <div class="form-error" id="error-negocio" aria-live="polite" hidden></div>
+              </fieldset>
+              <div class="form-actions">
+                <button type="button" class="btn btn-secondary form-btn-prev" disabled>Voltar</button>
+                <button type="button" class="btn btn-primary form-btn-next" data-next="2">Continuar</button>
+              </div>
+            </div>
+
+            <div class="form-step" data-step="2" role="group" aria-labelledby="step2-title" hidden>
+              <h3 id="step2-title" class="form-step-title">Passo 2 de 3: O que você precisa</h3>
+              <fieldset class="form-fieldset">
+                <legend class="visually-hidden">Qual seu objetivo principal?</legend>
+                <div class="radio-group" role="radiogroup" aria-label="Tipo de projeto">
+                  <label class="radio-option">
+                    <input type="radio" name="tipoProjeto" value="landing-page" required>
+                    <span class="radio-custom" aria-hidden="true"></span>
+                    <span class="radio-label">Página Express (a partir de R$ 99, foco em WhatsApp)</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="tipoProjeto" value="revisao-mobile" required>
+                    <span class="radio-custom" aria-hidden="true"></span>
+                    <span class="radio-label">Revisão Mobile (a partir de R$ 120, site já existente)</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="tipoProjeto" value="site-institucional" required>
+                    <span class="radio-custom" aria-hidden="true"></span>
+                    <span class="radio-label">Site Institucional Local (a partir de R$ 350)</span>
+                  </label>
+                  <label class="radio-option">
+                    <input type="radio" name="tipoProjeto" value="outro" required>
+                    <span class="radio-custom" aria-hidden="true"></span>
+                    <span class="radio-label">Ainda não sei, quero conversar antes</span>
+                  </label>
+                </div>
+                <div class="form-error" id="error-tipoProjeto" aria-live="polite" hidden></div>
+              </fieldset>
+              <div class="form-actions">
+                <button type="button" class="btn btn-secondary form-btn-prev" data-prev="1">Voltar</button>
+                <button type="button" class="btn btn-primary form-btn-next" data-next="3">Continuar</button>
+              </div>
+            </div>
+
+            <div class="form-step" data-step="3" role="group" aria-labelledby="step3-title" hidden>
+              <h3 id="step3-title" class="form-step-title">Passo 3 de 3: Seus dados de contato</h3>
+              <div class="form-field">
+                <label for="nome" class="form-label">Seu nome <span class="required" aria-hidden="true">*</span></label>
+                <input type="text" id="nome" name="nome" class="form-input" required autocomplete="name" placeholder="Ex.: João Silva">
+                <div class="form-error" id="error-nome" aria-live="polite" hidden></div>
+              </div>
+              <div class="form-field">
+                <label for="lead-contato" class="form-label">WhatsApp com DDD <span class="required" aria-hidden="true">*</span></label>
+                <input type="tel" id="lead-contato" name="contato" class="form-input" required autocomplete="tel" placeholder="(11) 99999-9999" inputmode="tel" maxlength="15">
+                <div class="form-error" id="error-contato" aria-live="polite" hidden></div>
+              </div>
+              <div class="form-field">
+                <label for="mensagem" class="form-label">Mensagem (opcional)</label>
+                <textarea id="mensagem" name="mensagem" class="form-textarea" rows="4" maxlength="2000" placeholder="Nome do seu negócio, cidade ou link do Instagram/site atual..."></textarea>
+                <div class="form-error" id="error-mensagem" aria-live="polite" hidden></div>
+              </div>
+              <input type="hidden" name="origem" value="site-oficial">
+              <div class="form-actions">
+                <button type="button" class="btn btn-secondary form-btn-prev" data-prev="2">Voltar</button>
+                <button type="submit" class="btn btn-whatsapp form-btn-submit">
+                  <span class="btn-loader" hidden aria-hidden="true"></span>
+                  <span class="btn-text">Enviar e gerar WhatsApp</span>
+                </button>
+              </div>
+            </div>
+          </form>
+
+          <div class="form-success" id="form-success" hidden role="status" aria-live="polite">
+            <div class="success-icon" aria-hidden="true">
+              <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"/><polyline points="22 4 12 14.01 9 11.01"/></svg>
+            </div>
+            <h3 class="success-title">Tudo pronto para continuar no WhatsApp</h3>
+            <p class="success-desc">Montamos sua mensagem com as opções escolhidas. Clique abaixo para abrir a conversa sem precisar redigitar nada.</p>
+            <div class="success-actions">
+              <a id="whatsapp-result-link" href="#contato" class="btn btn-whatsapp" target="_blank" rel="noopener noreferrer">Abrir WhatsApp com mensagem pronta</a>
+              <button type="button" id="copy-whatsapp-btn" class="btn btn-secondary">Copiar link do WhatsApp</button>
+              <button type="button" id="reset-lead-form-btn" class="btn btn-secondary">Enviar outro orçamento</button>
+            </div>
+            <p id="copy-feedback" class="success-note" aria-live="polite" hidden></p>
+          </div>
+        </div>
       </div>
     </section>
   </main>
 
-  <footer class="foot">
-    <span>Â© Omen â€” PresenÃ§a digital sem dor de cabeÃ§a.</span>
+  <footer class="site-footer" role="contentinfo">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a href="#topo" class="brand" aria-label="Omen — Voltar ao topo">
+          <img src="./assets/logo-escuro.png" alt="Omen" class="logo-img" width="69" height="30">
+        </a>
+        <p class="footer-tagline">Sites rápidos e profissionais para negócios locais. Você vê a prévia antes de pagar.</p>
+      </div>
+      <nav class="footer-nav" aria-label="Links do rodapé">
+        <a href="#demos" class="footer-link">Portfólio</a>
+        <a href="#servicos" class="footer-link">Serviços</a>
+        <a href="#como-funciona" class="footer-link">Processo</a>
+        <a href="#faq" class="footer-link">FAQ</a>
+        <a href="https://www.instagram.com/omen_network/" class="footer-link" target="_blank" rel="noopener noreferrer">@omen_network</a>
+      </nav>
+      <p class="footer-copy">© 2026 Omen. Todos os direitos reservados.</p>
+    </div>
   </footer>
+
+  <a href="#contato" class="whatsapp-float" aria-label="Pedir orçamento no WhatsApp">
+    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.454.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 9.86 9.86 0 0 1-.37-.377 10.47 10.47 0 0 1-.297-.222C8.167 18.896 5.833 16.43 4.249 13.33a9.925 9.925 0 0 1 0-1.417 9.79 9.79 0 0 1 5.03-1.377 9.9 9.9 0 0 1 1.377-.297 11.26 11.26 0 0 1 1.758.074c.372.15.743.373 1.041.607.725.568 1.478 1.489 1.758 2.06.199.372.199.744 0 1.116-.198.373-.745 1.421-1.758 2.06-.3.233-.67.456-1.04.606-.272.075-.725.075-1.516.075zm0 0"/></svg>
+  </a>
+
+  <script src="./app.js" defer></script>
 </body>
 </html>
