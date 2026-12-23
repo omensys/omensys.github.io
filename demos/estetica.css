@@ -1,0 +1,311 @@
+/* ========================================
+   DEMO 2 — AURA Pele & Bem-Estar (public/demos/estetica.css)
+   Clínica de Estética Orgânica · Editorial sereno, areia, linho e rosê
+   ======================================== */
+
+:root {
+    --asand: #FAF6F1;
+    --alinho: #F1E8DD;
+    --acacao: #3B2D26;
+    --acacao-hover: #523F35;
+    --arose: #C98A7E;
+    --arose-dark: #A96B5E;
+    --agold: #A67C46;
+    --atext: #2D2420;
+    --atext-muted: #6C5F57;
+    --asurface: #FFFFFF;
+    --aborder: rgba(59, 45, 38, 0.12);
+    --font-display: 'Cormorant Garamond', Georgia, serif;
+    --font-body: 'Nunito Sans', system-ui, sans-serif;
+}
+
+body {
+    background: var(--asand);
+    color: var(--atext);
+    font-family: var(--font-body);
+}
+h1, h2, h3, h4 { font-family: var(--font-display); color: var(--acacao); font-weight: 600; }
+
+.demo-topbar { background: rgba(250, 246, 241, 0.94); border-color: var(--aborder); }
+.demo-topbar-brand { color: var(--acacao); }
+.demo-topbar-label { color: var(--atext-muted); background: rgba(201, 138, 126, 0.15); }
+
+.section-eyebrow { color: var(--arose-dark); }
+.section-title { font-size: clamp(2rem, 4.2vw, 3.1rem); font-weight: 600; }
+.section-subtitle { color: var(--atext-muted); }
+
+.btn-primary { background: var(--acacao); color: #FAF6F1; }
+.btn-primary:hover:not(:disabled) { background: var(--acacao-hover); box-shadow: 0 8px 24px rgba(59, 45, 38, 0.22); }
+.btn-secondary { background: var(--asurface); color: var(--acacao); border-color: var(--aborder); }
+.btn-secondary:hover:not(:disabled) { background: var(--alinho); }
+.btn-outline { border-color: var(--acacao); color: var(--acacao); }
+.btn-outline:hover:not(:disabled) { background: var(--acacao); color: #FAF6F1; }
+.btn-whatsapp { background: #15803D; color: #FFFFFF; }
+.btn-whatsapp:hover:not(:disabled) { background: #16A34A; }
+
+/* ========================================
+   Hero Editorial Assimétrico
+   ======================================== */
+.e-hero {
+    padding: 56px 0 72px;
+    background: linear-gradient(180deg, var(--asand) 0%, var(--alinho) 100%);
+}
+.e-hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 48px;
+    align-items: center;
+}
+.e-hero-tag {
+    display: inline-block;
+    color: var(--arose-dark);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.16em;
+    font-size: 0.78rem;
+    margin-bottom: 14px;
+}
+.e-hero-title {
+    font-size: clamp(2.6rem, 5.2vw, 4.25rem);
+    font-style: italic;
+    font-weight: 600;
+    line-height: 1.05;
+    margin-bottom: 20px;
+}
+.e-hero-subtitle {
+    font-size: 1.1rem;
+    color: var(--atext-muted);
+    line-height: 1.75;
+    margin-bottom: 26px;
+    max-width: 520px;
+}
+.e-hero-trust {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 30px;
+}
+.e-trust-pill {
+    font-size: 0.84rem;
+    font-weight: 600;
+    color: var(--acacao);
+    background: rgba(255, 255, 255, 0.75);
+    border: 1px solid var(--aborder);
+    padding: 7px 14px;
+    border-radius: 999px;
+}
+.e-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+
+.e-hero-media { position: relative; }
+.e-hero-frame {
+    border-radius: 200px 200px 24px 24px;
+    overflow: hidden;
+    border: 6px solid rgba(255, 255, 255, 0.85);
+    box-shadow: 0 24px 60px rgba(59, 45, 38, 0.16);
+    background: var(--alinho);
+}
+.e-hero-frame img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+.e-hero-caption {
+    position: absolute;
+    bottom: -16px;
+    left: 24px;
+    background: rgba(255, 255, 255, 0.94);
+    backdrop-filter: blur(10px);
+    border: 1px solid var(--aborder);
+    padding: 12px 18px;
+    border-radius: var(--radius-lg);
+    box-shadow: 0 12px 28px rgba(59, 45, 38, 0.12);
+    font-size: 0.85rem;
+    color: var(--acacao);
+}
+.e-hero-caption strong { display: block; font-size: 0.92rem; }
+.e-hero-caption span { color: var(--atext-muted); font-size: 0.8rem; }
+
+/* ========================================
+   Catálogo de Procedimentos + Filtro
+   ======================================== */
+.e-procedimentos { background: var(--asand); }
+.filtro-container {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    margin-bottom: 36px;
+}
+.filtro-btn {
+    padding: 11px 22px;
+    border-radius: 999px;
+    background: var(--asurface);
+    border: 1.5px solid var(--aborder);
+    color: var(--atext);
+    font-weight: 600;
+    font-size: 0.9375rem;
+    min-height: 44px;
+    transition: all var(--transition-fast);
+}
+.filtro-btn:hover { border-color: var(--arose); color: var(--acacao); }
+.filtro-btn[aria-pressed="true"] {
+    background: var(--acacao);
+    border-color: var(--acacao);
+    color: #FAF6F1;
+    box-shadow: 0 6px 18px rgba(59, 45, 38, 0.2);
+}
+
+.procedure-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+    gap: 22px;
+}
+.procedure-card {
+    background: var(--asurface);
+    border: 1px solid var(--aborder);
+    border-radius: var(--radius-xl);
+    padding: 26px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+.procedure-card:hover {
+    transform: translateY(-4px);
+    border-color: var(--arose);
+    box-shadow: 0 14px 34px rgba(59, 45, 38, 0.08);
+}
+.procedure-badge {
+    align-self: flex-start;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: var(--arose-dark);
+    background: rgba(201, 138, 126, 0.16);
+    padding: 5px 12px;
+    border-radius: 999px;
+}
+.procedure-card h3 { font-size: 1.55rem; color: var(--acacao); }
+.procedure-card p { color: var(--atext-muted); font-size: 0.95rem; flex: 1; }
+.procedure-meta {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 12px 0;
+    border-top: 1px solid var(--aborder);
+    border-bottom: 1px solid var(--aborder);
+    font-size: 0.92rem;
+    color: var(--atext-muted);
+}
+.procedure-price { font-family: var(--font-display); font-size: 1.35rem; font-weight: 700; color: var(--acacao); }
+.procedure-card-actions { display: flex; flex-direction: column; gap: 8px; margin-top: 4px; }
+
+/* ========================================
+   Bloco Editorial — Primeira Visita
+   ======================================== */
+.e-visita { background: var(--alinho); }
+.visita-card {
+    background: var(--asurface);
+    border: 1px solid var(--aborder);
+    border-radius: var(--radius-xl);
+    padding: 44px;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 36px;
+    align-items: center;
+    box-shadow: 0 12px 36px rgba(59, 45, 38, 0.06);
+}
+.visita-copy h2 { font-size: clamp(1.9rem, 3.5vw, 2.5rem); font-style: italic; margin-bottom: 14px; }
+.visita-copy p { color: var(--atext-muted); font-size: 1.02rem; line-height: 1.75; }
+.visita-lista { display: grid; gap: 14px; }
+.visita-lista li {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    background: var(--asand);
+    border: 1px solid var(--aborder);
+    border-radius: var(--radius-md);
+    padding: 14px 16px;
+    font-weight: 600;
+    font-size: 0.94rem;
+    color: var(--acacao);
+}
+.visita-lista svg { color: var(--arose-dark); flex-shrink: 0; margin-top: 2px; }
+
+/* ========================================
+   FAQ + Pré-Agendamento
+   ======================================== */
+.e-faq { background: var(--asand); }
+.accordion-trigger { background: var(--asurface); border-color: var(--aborder); color: var(--acacao); }
+.accordion-trigger:hover { background: var(--alinho); }
+.accordion-trigger[aria-expanded="true"] { border-color: var(--arose); background: var(--alinho); }
+.accordion-panel { background: var(--asurface); border-color: var(--arose); color: var(--atext-muted); }
+
+.e-agendamento { background: linear-gradient(180deg, var(--alinho) 0%, var(--asand) 100%); }
+.agendamento-card {
+    max-width: 680px;
+    margin: 0 auto;
+    background: var(--asurface);
+    border: 1px solid var(--aborder);
+    border-radius: var(--radius-xl);
+    padding: 40px;
+    box-shadow: 0 18px 48px rgba(59, 45, 38, 0.09);
+}
+.agendamento-card h2 { font-size: 2.3rem; font-style: italic; text-align: center; margin-bottom: 8px; }
+.agendamento-desc { text-align: center; color: var(--atext-muted); margin-bottom: 28px; }
+
+.form-input, .form-textarea, .form-select { border-color: var(--aborder); background: var(--asand); }
+.form-input:focus, .form-textarea:focus, .form-select:focus {
+    background: var(--asurface);
+    border-color: var(--arose-dark);
+    box-shadow: 0 0 0 3px rgba(201, 138, 126, 0.22);
+}
+
+.turno-group {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 10px;
+}
+.turno-btn {
+    position: relative;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 13px 14px;
+    border-radius: var(--radius-md);
+    border: 1.5px solid var(--aborder);
+    background: var(--asand);
+    color: var(--acacao);
+    font-weight: 600;
+    cursor: pointer;
+    min-height: 48px;
+    transition: all var(--transition-fast);
+}
+.turno-btn input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.turno-btn:hover { border-color: var(--arose-dark); }
+.turno-btn:has(input:focus-visible) { outline: 3px solid var(--arose-dark); outline-offset: 2px; }
+.turno-btn[data-active="true"],
+.turno-btn:has(input:checked) {
+    background: var(--acacao);
+    border-color: var(--acacao);
+    color: #FAF6F1;
+}
+
+.demo-footer { background: var(--acacao); color: rgba(250, 246, 241, 0.8); }
+.mobile-bar { background: var(--acacao); }
+.mobile-bar-btn { color: #FAF6F1; }
+.mobile-bar-btn:hover { background: rgba(255, 255, 255, 0.1); }
+
+@media (max-width: 900px) {
+    .e-hero-grid { grid-template-columns: 1fr; gap: 32px; }
+    .e-hero-caption { position: static; margin-top: 14px; }
+    .visita-card { grid-template-columns: 1fr; padding: 28px; }
+}
+@media (max-width: 768px) {
+    .e-hero { padding: 36px 0 48px; }
+    .e-hero-actions { flex-direction: column; }
+    .e-hero-actions .btn { width: 100%; }
+    .agendamento-card { padding: 26px 20px; }
+    .turno-group { grid-template-columns: 1fr; }
+}

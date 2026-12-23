@@ -1,0 +1,257 @@
+/* ========================================
+   DEMO 3 — Monteiro & Azevedo Advocacia (public/demos/advocacia.css)
+   Escritório Jurídico · Sóbrio, editorial, azul-marinho e latão
+   ======================================== */
+
+:root {
+    --abg: #F7F6F2;
+    --abg-alt: #EFECE4;
+    --anavy: #0F1D32;
+    --anavy-soft: #1B2E4B;
+    --abrass: #C9A45C;
+    --abrass-dark: #9B7732;
+    --atext: #1A2434;
+    --atext-muted: #556070;
+    --asurface: #FFFFFF;
+    --aborder: rgba(15, 29, 50, 0.12);
+    --font-display: 'Playfair Display', Georgia, serif;
+    --font-body: 'Source Sans 3', system-ui, sans-serif;
+}
+
+body {
+    background: var(--abg);
+    color: var(--atext);
+    font-family: var(--font-body);
+}
+h1, h2, h3, h4 { font-family: var(--font-display); color: var(--anavy); }
+
+.demo-topbar { background: rgba(247, 246, 242, 0.95); border-color: var(--aborder); }
+.demo-topbar-brand { color: var(--anavy); }
+.demo-topbar-label { color: var(--atext-muted); background: rgba(15, 29, 50, 0.06); }
+
+.section-eyebrow { color: var(--abrass-dark); }
+.section-subtitle { color: var(--atext-muted); }
+
+.btn-primary { background: var(--anavy); color: #FFFFFF; }
+.btn-primary:hover:not(:disabled) { background: var(--anavy-soft); box-shadow: 0 8px 24px rgba(15, 29, 50, 0.22); }
+.btn-secondary { background: var(--asurface); color: var(--anavy); border-color: var(--aborder); }
+.btn-secondary:hover:not(:disabled) { background: var(--abg-alt); }
+.btn-outline { border-color: var(--anavy); color: var(--anavy); }
+.btn-outline:hover:not(:disabled) { background: var(--anavy); color: #FFFFFF; }
+.btn-brass { background: var(--abrass); color: var(--anavy); font-weight: 700; }
+.btn-brass:hover:not(:disabled) { background: #D7B46E; }
+
+/* ========================================
+   Hero Editorial 50/50
+   ======================================== */
+.a-hero {
+    padding: 64px 0 76px;
+    background: linear-gradient(180deg, var(--abg) 0%, var(--abg-alt) 100%);
+    border-bottom: 1px solid var(--aborder);
+}
+.a-hero-grid {
+    display: grid;
+    grid-template-columns: 1.05fr 0.95fr;
+    gap: 48px;
+    align-items: center;
+}
+.a-hero-tag {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    color: var(--abrass-dark);
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.14em;
+    font-size: 0.78rem;
+    margin-bottom: 16px;
+}
+.a-hero-tag::before {
+    content: '';
+    width: 28px;
+    height: 2px;
+    background: var(--abrass);
+}
+.a-hero-title {
+    font-size: clamp(2.4rem, 4.8vw, 3.85rem);
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+.a-hero-subtitle {
+    font-size: 1.125rem;
+    color: var(--atext-muted);
+    line-height: 1.72;
+    margin-bottom: 26px;
+    max-width: 540px;
+}
+.a-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 28px; }
+.a-credentials {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 16px 24px;
+    padding-top: 20px;
+    border-top: 1px solid var(--aborder);
+    font-size: 0.875rem;
+    color: var(--atext-muted);
+    font-weight: 600;
+}
+
+.a-hero-frame {
+    position: relative;
+    border-radius: 8px;
+    overflow: hidden;
+    border: 1px solid rgba(15, 29, 50, 0.18);
+    box-shadow: 0 22px 54px rgba(15, 29, 50, 0.18);
+}
+.a-hero-frame::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    border-top: 4px solid var(--abrass);
+    pointer-events: none;
+    z-index: 1;
+}
+.a-hero-frame img {
+    width: 100%;
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* Pilares de Confiança */
+.a-pillars {
+    background: var(--anavy);
+    color: #F7F6F2;
+    padding: 28px 0;
+}
+.a-pillars-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 20px;
+}
+.a-pillar {
+    padding: 6px 12px;
+    border-left: 2px solid var(--abrass);
+}
+.a-pillar strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: #FFFFFF;
+    margin-bottom: 4px;
+}
+.a-pillar span { font-size: 0.9rem; color: rgba(247, 246, 242, 0.78); }
+
+/* ========================================
+   Áreas de Atuação
+   ======================================== */
+.a-areas { background: var(--abg); }
+.areas-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 300px), 1fr));
+    gap: 22px;
+}
+.area-card {
+    background: var(--asurface);
+    border: 1px solid var(--aborder);
+    border-top: 3px solid var(--abrass);
+    border-radius: var(--radius-lg);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    transition: transform var(--transition-base), box-shadow var(--transition-base), border-color var(--transition-base);
+}
+.area-card:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 14px 34px rgba(15, 29, 50, 0.08);
+    border-top-color: var(--anavy);
+}
+.area-icon {
+    width: 48px;
+    height: 48px;
+    border-radius: 10px;
+    background: rgba(15, 29, 50, 0.06);
+    color: var(--anavy);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+.area-card h3 { font-size: 1.3rem; }
+.area-card p { color: var(--atext-muted); font-size: 0.95rem; line-height: 1.65; }
+
+/* ========================================
+   FAQ Jurídico
+   ======================================== */
+.a-faq { background: var(--abg-alt); }
+.accordion-trigger { background: var(--asurface); border-color: var(--aborder); color: var(--anavy); }
+.accordion-trigger:hover { background: #FAF9F6; }
+.accordion-trigger[aria-expanded="true"] { border-color: var(--abrass); background: #FFFFFF; }
+.accordion-panel { background: var(--asurface); border-color: var(--abrass); color: var(--atext-muted); }
+
+/* ========================================
+   Triagem Confidencial (Marinho + Latão)
+   ======================================== */
+.a-triagem { background: var(--abg); }
+.triagem-card {
+    max-width: 700px;
+    margin: 0 auto;
+    background: var(--anavy);
+    color: #F7F6F2;
+    border-radius: var(--radius-xl);
+    padding: 44px;
+    border-top: 4px solid var(--abrass);
+    box-shadow: 0 22px 54px rgba(15, 29, 50, 0.22);
+}
+.triagem-card h2 {
+    color: #FFFFFF;
+    font-size: clamp(1.85rem, 3.6vw, 2.4rem);
+    text-align: center;
+    margin-bottom: 10px;
+}
+.triagem-desc {
+    color: rgba(247, 246, 242, 0.82);
+    text-align: center;
+    max-width: 540px;
+    margin: 0 auto 28px;
+    font-size: 0.98rem;
+}
+.triagem-card .form-label { color: #F7F6F2; }
+.triagem-card .required { color: #FBBF24; }
+.triagem-card .form-input,
+.triagem-card .form-textarea,
+.triagem-card .form-select {
+    background: #FFFFFF;
+    color: var(--anavy);
+    border-color: rgba(255, 255, 255, 0.25);
+}
+.triagem-card .form-input:focus,
+.triagem-card .form-textarea:focus,
+.triagem-card .form-select:focus {
+    border-color: var(--abrass);
+    box-shadow: 0 0 0 3px rgba(201, 164, 92, 0.35);
+}
+.triagem-card .form-error { color: #FDA4AF; }
+.triagem-card .form-error-global {
+    background: rgba(251, 113, 133, 0.16);
+    border-color: #FDA4AF;
+    color: #FFE4E6;
+}
+.triagem-card .demo-result-box h3 { color: #FFFFFF; }
+.triagem-card .demo-result-box p { color: rgba(247, 246, 242, 0.85); }
+.triagem-card .demo-result-box .success-icon { background: rgba(74, 222, 128, 0.18); color: #4ADE80; }
+
+.demo-footer { background: var(--anavy); color: rgba(247, 246, 242, 0.78); }
+.mobile-bar { background: var(--anavy); }
+.mobile-bar-btn { color: #FFFFFF; }
+.mobile-bar-btn:hover { background: rgba(255, 255, 255, 0.1); }
+
+@media (max-width: 900px) {
+    .a-hero-grid { grid-template-columns: 1fr; gap: 32px; }
+    .a-pillars-grid { grid-template-columns: 1fr; gap: 16px; }
+}
+@media (max-width: 768px) {
+    .a-hero { padding: 40px 0 52px; }
+    .a-hero-actions { flex-direction: column; }
+    .a-hero-actions .btn { width: 100%; }
+    .triagem-card { padding: 28px 20px; }
+}

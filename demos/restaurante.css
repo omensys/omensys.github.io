@@ -1,0 +1,362 @@
+/* ========================================
+   DEMO 1 — Brasa & Brioche (public/demos/restaurante.css)
+   Hamburgueria Artesanal · Quente, apetitoso e direto ao pedido
+   ======================================== */
+
+:root {
+    --rbg: #FBF6EE;
+    --rbg-warm: #F3E9DB;
+    --rink: #1B1714;
+    --rcta: #C84B24;
+    --rcta-hover: #AD3E1B;
+    --raccent: #D98A1C;
+    --rtext: #251E19;
+    --rtext-muted: #5F564F;
+    --rsurface: #FFFFFF;
+    --rborder: rgba(27, 23, 20, 0.12);
+    --font-display: 'Fraunces', Georgia, serif;
+    --font-body: 'DM Sans', system-ui, sans-serif;
+}
+
+body {
+    background: var(--rbg);
+    color: var(--rtext);
+    font-family: var(--font-body);
+}
+h1, h2, h3, h4 { font-family: var(--font-display); color: var(--rink); }
+
+.demo-topbar { background: rgba(251, 246, 238, 0.94); border-color: var(--rborder); }
+.demo-topbar-brand { color: var(--rink); }
+.demo-topbar-label { color: var(--rtext-muted); background: rgba(200, 75, 36, 0.08); }
+
+.section-eyebrow { color: var(--rcta); }
+.section-subtitle { color: var(--rtext-muted); }
+
+.btn-primary { background: var(--rcta); color: #FFFFFF; }
+.btn-primary:hover:not(:disabled) { background: var(--rcta-hover); box-shadow: 0 8px 24px rgba(200, 75, 36, 0.35); }
+.btn-secondary { background: var(--rsurface); color: var(--rink); border-color: var(--rborder); }
+.btn-secondary:hover:not(:disabled) { background: var(--rbg-warm); }
+
+/* ========================================
+   Hero Full-Bleed Cinematográfico
+   ======================================== */
+.r-hero {
+    position: relative;
+    min-height: 76vh;
+    display: flex;
+    align-items: flex-end;
+    padding: 88px 0 64px;
+    background-image:
+        linear-gradient(180deg, rgba(27, 23, 20, 0.25) 0%, rgba(27, 23, 20, 0.58) 48%, rgba(27, 23, 20, 0.92) 100%),
+        url('../assets/demo-restaurante.jpg');
+    background-size: cover;
+    background-position: center;
+    color: #FBF6EE;
+}
+.r-hero-content { max-width: 720px; }
+.r-hero-badge {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    padding: 7px 14px;
+    border-radius: 999px;
+    background: rgba(217, 138, 28, 0.22);
+    border: 1px solid rgba(251, 246, 238, 0.28);
+    color: #FDE6C4;
+    font-size: 0.84rem;
+    font-weight: 600;
+    margin-bottom: 18px;
+    backdrop-filter: blur(8px);
+}
+.r-hero-badge-dot {
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background: #4ADE80;
+    box-shadow: 0 0 0 4px rgba(74, 222, 128, 0.25);
+}
+.r-hero-title {
+    color: #FBF6EE;
+    font-size: clamp(2.6rem, 6vw, 4.4rem);
+    font-weight: 900;
+    letter-spacing: -0.02em;
+    margin-bottom: 14px;
+}
+.r-hero-subtitle {
+    font-size: clamp(1.0625rem, 2vw, 1.25rem);
+    color: rgba(251, 246, 238, 0.9);
+    max-width: 580px;
+    margin-bottom: 24px;
+}
+.r-hero-meta {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px 22px;
+    margin-bottom: 28px;
+    font-size: 0.9375rem;
+    color: #F5E6D3;
+}
+.r-hero-meta-item { display: inline-flex; align-items: center; gap: 8px; }
+.r-hero-actions { display: flex; flex-wrap: wrap; gap: 12px; }
+.r-btn-ghost {
+    background: rgba(251, 246, 238, 0.14);
+    color: #FFFFFF;
+    border: 1px solid rgba(251, 246, 238, 0.35);
+    backdrop-filter: blur(8px);
+}
+.r-btn-ghost:hover { background: rgba(251, 246, 238, 0.24); }
+
+/* Faixa de Destaques */
+.r-highlights {
+    background: var(--rink);
+    color: #FBF6EE;
+    padding: 20px 0;
+}
+.r-highlights-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 16px;
+    text-align: center;
+}
+.r-highlight-item strong {
+    display: block;
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    color: #F7C578;
+}
+.r-highlight-item span { font-size: 0.875rem; color: rgba(251, 246, 238, 0.8); }
+
+/* ========================================
+   Cardápio Interativo + Resumo do Pedido
+   ======================================== */
+.r-cardapio { background: var(--rbg); }
+
+.tabs {
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+    flex-wrap: wrap;
+    margin-bottom: 32px;
+}
+.tab-btn {
+    padding: 12px 24px;
+    border-radius: 999px;
+    border: 1.5px solid var(--rborder);
+    background: var(--rsurface);
+    color: var(--rtext-muted);
+    font-weight: 600;
+    font-size: 0.96875rem;
+    transition: all var(--transition-fast);
+    min-height: 46px;
+}
+.tab-btn:hover { border-color: var(--rcta); color: var(--rink); }
+.tab-btn[aria-selected="true"] {
+    background: var(--rcta);
+    border-color: var(--rcta);
+    color: #FFFFFF;
+    box-shadow: 0 6px 18px rgba(200, 75, 36, 0.28);
+}
+
+.r-cardapio-layout {
+    display: grid;
+    grid-template-columns: minmax(0, 1fr) 340px;
+    gap: 28px;
+    align-items: start;
+}
+
+.menu-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 20px;
+}
+.menu-item {
+    background: var(--rsurface);
+    border: 1px solid var(--rborder);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    gap: 18px;
+    transition: transform var(--transition-base), border-color var(--transition-base), box-shadow var(--transition-base);
+}
+.menu-item:hover {
+    transform: translateY(-3px);
+    border-color: rgba(200, 75, 36, 0.45);
+    box-shadow: 0 12px 30px rgba(27, 23, 20, 0.08);
+}
+.menu-item-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 12px;
+    margin-bottom: 8px;
+}
+.menu-item-badge {
+    display: inline-block;
+    font-size: 0.72rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    color: var(--rcta);
+    background: rgba(200, 75, 36, 0.1);
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 10px;
+}
+.menu-item-name { font-size: 1.3rem; }
+.menu-item-price {
+    font-family: var(--font-display);
+    font-size: 1.15rem;
+    font-weight: 700;
+    color: var(--rcta);
+    white-space: nowrap;
+}
+.menu-item-desc { color: var(--rtext-muted); font-size: 0.9375rem; line-height: 1.55; }
+.menu-item-actions {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding-top: 12px;
+    border-top: 1px solid var(--rborder);
+}
+.qty-control {
+    display: inline-flex;
+    align-items: center;
+    gap: 8px;
+    background: var(--rbg);
+    border: 1px solid var(--rborder);
+    border-radius: var(--radius-md);
+    padding: 4px;
+    flex: 1;
+    justify-content: space-between;
+}
+.qty-btn {
+    width: 36px;
+    height: 36px;
+    border-radius: 8px;
+    background: var(--rsurface);
+    border: 1px solid var(--rborder);
+    font-weight: 700;
+    font-size: 1.1rem;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--rink);
+    transition: background var(--transition-fast), color var(--transition-fast);
+}
+.qty-btn:hover { background: var(--rcta); color: #FFFFFF; border-color: var(--rcta); }
+.qty-value { font-weight: 700; min-width: 24px; text-align: center; }
+
+/* Sacola / Resumo do Pedido */
+.order-summary {
+    position: sticky;
+    top: 86px;
+    background: var(--rsurface);
+    border: 1.5px solid var(--rborder);
+    border-radius: var(--radius-xl);
+    padding: 24px;
+    box-shadow: 0 14px 36px rgba(27, 23, 20, 0.08);
+}
+.order-summary-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding-bottom: 14px;
+    margin-bottom: 16px;
+    border-bottom: 1px solid var(--rborder);
+}
+.order-summary-header h3 { font-size: 1.3rem; }
+.order-count-pill {
+    font-size: 0.8rem;
+    font-weight: 700;
+    background: rgba(200, 75, 36, 0.12);
+    color: var(--rcta);
+    padding: 4px 10px;
+    border-radius: 999px;
+}
+.order-empty {
+    color: var(--rtext-muted);
+    font-size: 0.92rem;
+    padding: 18px 0;
+    text-align: center;
+}
+.order-list { display: flex; flex-direction: column; gap: 10px; margin-bottom: 16px; }
+.order-item {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 10px;
+    padding-bottom: 10px;
+    border-bottom: 1px dashed var(--rborder);
+    font-size: 0.92rem;
+}
+.order-item-title { font-weight: 600; color: var(--rink); }
+.order-item-sub { font-size: 0.82rem; color: var(--rtext-muted); }
+.order-total-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    padding: 14px 0 18px;
+    border-top: 1.5px solid var(--rborder);
+    font-size: 1rem;
+    font-weight: 600;
+}
+.order-total-value {
+    font-family: var(--font-display);
+    font-size: 1.5rem;
+    color: var(--rcta);
+}
+.order-actions { display: flex; flex-direction: column; gap: 10px; }
+.order-clear-btn { font-size: 0.85rem; color: var(--rtext-muted); padding: 8px; }
+.order-clear-btn:hover { color: var(--rcta); }
+
+/* ========================================
+   Horários, Endereço e Pedido Direto
+   ======================================== */
+.r-info { background: var(--rbg-warm); }
+.info-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(min(100%, 280px), 1fr));
+    gap: 20px;
+}
+.info-card {
+    background: var(--rsurface);
+    border: 1px solid var(--rborder);
+    border-radius: var(--radius-xl);
+    padding: 28px;
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+.info-card-header { display: flex; align-items: center; gap: 12px; color: var(--rcta); }
+.info-card-header h3 { font-size: 1.35rem; }
+.info-list { display: flex; flex-direction: column; gap: 10px; }
+.info-list li {
+    display: flex;
+    justify-content: space-between;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--rborder);
+    font-size: 0.9375rem;
+}
+.info-list li:last-child { border-bottom: none; padding-bottom: 0; }
+.info-address { font-style: normal; display: flex; flex-direction: column; gap: 6px; color: var(--rtext-muted); }
+.info-map-link { color: var(--rcta); font-weight: 700; margin-top: 8px; display: inline-flex; align-items: center; gap: 6px; }
+.info-map-link:hover { text-decoration: underline; }
+.info-desc { color: var(--rtext-muted); font-size: 0.95rem; }
+
+.demo-footer { background: var(--rink); color: rgba(251, 246, 238, 0.78); border-color: rgba(255, 255, 255, 0.1); }
+.mobile-bar { background: var(--rink); }
+.mobile-bar-btn { color: #FBF6EE; }
+.mobile-bar-btn:hover { background: rgba(255, 255, 255, 0.1); }
+
+@media (max-width: 960px) {
+    .r-cardapio-layout { grid-template-columns: 1fr; }
+    .order-summary { position: static; }
+}
+@media (max-width: 768px) {
+    .r-hero { min-height: 62vh; padding: 64px 0 44px; }
+    .r-highlights-grid { grid-template-columns: 1fr; gap: 12px; }
+    .r-hero-actions { flex-direction: column; }
+    .r-hero-actions .btn { width: 100%; }
+}

@@ -1,0 +1,418 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Brasa & Brioche — Hamburgueria artesanal. Cardápio interativo com resumo automático e pedido direto no WhatsApp.">
+    <title>Brasa &amp; Brioche | Demo Omen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700;9..144,900&family=DM+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./demos.css">
+    <link rel="stylesheet" href="./restaurante.css">
+</head>
+<body class="has-mobile-bar">
+    <a href="#conteudo-principal" class="skip-link">Pular para o cardápio</a>
+
+    <header class="demo-topbar" role="banner">
+        <div class="demo-topbar-inner">
+            <a href="../index.html" class="demo-topbar-brand" aria-label="Voltar para o site da Omen">
+                <span class="demo-topbar-arrow" aria-hidden="true">←</span>
+                <span>Voltar para a Omen</span>
+            </a>
+            <span class="demo-topbar-label">Projeto Demonstrativo — Portfólio Omen</span>
+            <a href="../index.html#contato" class="demo-topbar-cta">
+                Quero um site assim
+            </a>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="r-hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="r-hero-content">
+                    <span class="r-hero-badge">
+                        <span class="r-hero-badge-dot" aria-hidden="true"></span>
+                        Aberto hoje · 18h às 23h · Delivery e Balcão
+                    </span>
+                    <h1 id="hero-title" class="r-hero-title">Brasa &amp; Brioche</h1>
+                    <p class="r-hero-subtitle">Hamburgueria artesanal na brasa de carvão, pão brioche selado na manteiga e molhos feitos na casa todos os dias.</p>
+                    <div class="r-hero-meta">
+                        <span class="r-hero-meta-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            Entrega média: 35–45 min
+                        </span>
+                        <span class="r-hero-meta-item">
+                            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            Rua das Flores, 123 · Centro
+                        </span>
+                    </div>
+                    <div class="r-hero-actions">
+                        <a href="#cardapio" class="btn btn-primary">Montar meu pedido</a>
+                        <a href="#horarios" class="btn r-btn-ghost">Ver horários e endereço</a>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section class="r-highlights" aria-label="Destaques da casa">
+            <div class="container">
+                <div class="r-highlights-grid">
+                    <div class="r-highlight-item">
+                        <strong>Blend 100% Angus na Brasa</strong>
+                        <span>Moído fresco todos os dias, sem conservantes</span>
+                    </div>
+                    <div class="r-highlight-item">
+                        <strong>Pão Brioche Artesanal</strong>
+                        <span>Assado no dia e selado na manteiga de garrafa</span>
+                    </div>
+                    <div class="r-highlight-item">
+                        <strong>Pedido sem taxa de aplicativo</strong>
+                        <span>Monte aqui e envie direto no WhatsApp da cozinha</span>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="cardapio" class="r-cardapio js-tabs-container" aria-labelledby="cardapio-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-eyebrow">Cardápio Interativo</span>
+                    <h2 id="cardapio-title" class="section-title">Escolha e monte seu pedido</h2>
+                    <p class="section-subtitle">Use os botões + e − para somar seus itens. O resumo atualiza na hora e já monta sua mensagem do WhatsApp.</p>
+                </header>
+
+                <div class="tabs" role="tablist" aria-label="Categorias do cardápio">
+                    <button type="button" role="tab" class="tab-btn" aria-selected="true" aria-controls="panel-burgers" id="tab-burgers" tabindex="0">Burgers na Brasa</button>
+                    <button type="button" role="tab" class="tab-btn" aria-selected="false" aria-controls="panel-porcoes" id="tab-porcoes" tabindex="-1">Porções</button>
+                    <button type="button" role="tab" class="tab-btn" aria-selected="false" aria-controls="panel-bebidas" id="tab-bebidas" tabindex="-1">Bebidas</button>
+                </div>
+
+                <div class="r-cardapio-layout">
+                    <div>
+                        <div role="tabpanel" id="panel-burgers" aria-labelledby="tab-burgers">
+                            <div class="menu-grid">
+                                <article class="menu-item" data-item-id="brasa-classico" data-item-name="Brasa Clássico" data-item-price="28.90">
+                                    <div>
+                                        <span class="menu-item-badge">Mais pedido</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Brasa Clássico</h3>
+                                            <span class="menu-item-price">R$ 28,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Blend 180g na brasa, queijo cheddar maturado, cebola caramelizada, alface crocante, tomate e molho defumado no pão brioche.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Brasa Clássico">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover um Brasa Clássico">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar um Brasa Clássico">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="brioche-duplo" data-item-name="Brioche Duplo" data-item-price="36.90">
+                                    <div>
+                                        <span class="menu-item-badge">Duplo 360g</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Brioche Duplo</h3>
+                                            <span class="menu-item-price">R$ 36,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Dois blends 180g, cheddar duplo derretido, bacon artesanal crocante, cebola roxa, picles da casa e molho especial.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Brioche Duplo">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover um Brioche Duplo">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar um Brioche Duplo">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="costela-desfiada" data-item-name="Costela Desfiada" data-item-price="34.90">
+                                    <div>
+                                        <span class="menu-item-badge">Especial do Chef</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Costela Desfiada</h3>
+                                            <span class="menu-item-price">R$ 34,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Costela bovina assada por 12 horas, queijo provolone maçaricado, cebola crispy, rúcula fresca e barbecue artesanal.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Costela Desfiada">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover uma Costela Desfiada">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar uma Costela Desfiada">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="veggie-brasa" data-item-name="Veggie Brasa" data-item-price="26.90">
+                                    <div>
+                                        <span class="menu-item-badge">Vegetariano</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Veggie Brasa</h3>
+                                            <span class="menu-item-price">R$ 26,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Hambúrguer artesanal de grão-de-bico e beterraba defumada, queijo coalho grelhado, rúcula, tomate seco e maionese de ervas.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Veggie Brasa">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover um Veggie Brasa">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar um Veggie Brasa">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <div role="tabpanel" id="panel-porcoes" aria-labelledby="tab-porcoes" hidden>
+                            <div class="menu-grid">
+                                <article class="menu-item" data-item-id="batatas-rusticas" data-item-name="Batatas Rústicas" data-item-price="18.90">
+                                    <div>
+                                        <span class="menu-item-badge">Acompanhamento</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Batatas Rústicas</h3>
+                                            <span class="menu-item-price">R$ 18,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Com casca, alecrim fresco, alho confitado e maionese verde da casa.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Batatas Rústicas">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover Batatas Rústicas">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar Batatas Rústicas">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="onion-rings" data-item-name="Onion Rings" data-item-price="16.90">
+                                    <div>
+                                        <span class="menu-item-badge">Crocante</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Onion Rings</h3>
+                                            <span class="menu-item-price">R$ 16,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Anéis de cebola empanados na cerveja artesanal, super crocantes com molho barbecue.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Onion Rings">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover Onion Rings">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar Onion Rings">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="mandioca-frita" data-item-name="Mandioca Frita" data-item-price="15.90">
+                                    <div>
+                                        <span class="menu-item-badge">Clássica</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Mandioca Frita</h3>
+                                            <span class="menu-item-price">R$ 15,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Mandioca selecionada frita na hora, macia por dentro, acompanhada de aioli de limão.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Mandioca Frita">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover Mandioca Frita">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar Mandioca Frita">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="combo-porcoes" data-item-name="Combo Porções" data-item-price="42.90">
+                                    <div>
+                                        <span class="menu-item-badge">Serve 3 pessoas</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Combo Porções</h3>
+                                            <span class="menu-item-price">R$ 42,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Batatas rústicas, onion rings, mandioca frita e 3 molhos artesanais à escolha.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Combo Porções">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover Combo Porções">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar Combo Porções">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+
+                        <div role="tabpanel" id="panel-bebidas" aria-labelledby="tab-bebidas" hidden>
+                            <div class="menu-grid">
+                                <article class="menu-item" data-item-id="chopp-artesanal" data-item-name="Chopp Artesanal 300ml" data-item-price="12.90">
+                                    <div>
+                                        <span class="menu-item-badge">Gelado</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Chopp Artesanal 300ml</h3>
+                                            <span class="menu-item-price">R$ 12,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Pilsen ou IPA rotativa da semana, tirado na temperatura ideal.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Chopp Artesanal">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover Chopp Artesanal">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar Chopp Artesanal">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="refri-artesanal" data-item-name="Refrigerante Artesanal" data-item-price="8.90">
+                                    <div>
+                                        <span class="menu-item-badge">Da casa</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Refrigerante Artesanal</h3>
+                                            <span class="menu-item-price">R$ 8,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Guaraná natural, limão siciliano ou hibisco com gengibre.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Refrigerante Artesanal">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover Refrigerante Artesanal">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar Refrigerante Artesanal">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="limonada-casa" data-item-name="Limonada da Casa" data-item-price="7.90">
+                                    <div>
+                                        <span class="menu-item-badge">Natural</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Limonada da Casa</h3>
+                                            <span class="menu-item-price">R$ 7,90</span>
+                                        </div>
+                                        <p class="menu-item-desc">Limão tahiti espremido na hora com hortelã fresca.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Limonada da Casa">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover Limonada da Casa">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar Limonada da Casa">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+
+                                <article class="menu-item" data-item-id="agua-500ml" data-item-name="Água 500ml" data-item-price="5.00">
+                                    <div>
+                                        <span class="menu-item-badge">500ml</span>
+                                        <div class="menu-item-top">
+                                            <h3 class="menu-item-name">Água com ou sem Gás</h3>
+                                            <span class="menu-item-price">R$ 5,00</span>
+                                        </div>
+                                        <p class="menu-item-desc">Garrafa 500ml bem gelada.</p>
+                                    </div>
+                                    <div class="menu-item-actions">
+                                        <div class="qty-control" aria-label="Quantidade de Água">
+                                            <button type="button" class="qty-btn qty-minus" aria-label="Remover Água">−</button>
+                                            <span class="qty-value">0</span>
+                                            <button type="button" class="qty-btn qty-plus" aria-label="Adicionar Água">+</button>
+                                        </div>
+                                    </div>
+                                </article>
+                            </div>
+                        </div>
+                    </div>
+
+                    <aside id="order-summary" class="order-summary" aria-label="Resumo do seu pedido">
+                        <div class="order-summary-header">
+                            <h3>Seu Pedido</h3>
+                            <span id="order-count-pill" class="order-count-pill">0 itens</span>
+                        </div>
+                        <p id="order-empty" class="order-empty">Clique em <strong>+</strong> nos itens do cardápio para montar seu pedido automaticamente.</p>
+                        <ul id="order-list" class="order-list" hidden></ul>
+                        <div class="order-total-row">
+                            <span>Total estimado</span>
+                            <span id="order-total" class="order-total-value">R$ 0,00</span>
+                        </div>
+                        <div class="order-actions">
+                            <a id="order-whatsapp-btn" href="https://wa.me/5511952026054?text=Oi!%20Quero%20fazer%20um%20pedido%20na%20Brasa%20%26%20Brioche." target="_blank" rel="noopener noreferrer" class="btn btn-whatsapp btn-block">Pedir direto no WhatsApp</a>
+                            <button type="button" id="order-clear-btn" class="order-clear-btn" hidden>Limpar itens do pedido</button>
+                        </div>
+                    </aside>
+                </div>
+            </div>
+        </section>
+
+        <section id="horarios" class="r-info" aria-labelledby="info-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-eyebrow">Visite ou Peça em Casa</span>
+                    <h2 id="info-title" class="section-title">Horários, endereço e delivery</h2>
+                </header>
+                <div class="info-grid">
+                    <article class="info-card">
+                        <header class="info-card-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                            <h3>Horários</h3>
+                        </header>
+                        <ul class="info-list">
+                            <li><span>Terça a Quinta</span><strong>18h – 23h</strong></li>
+                            <li><span>Sexta e Sábado</span><strong>18h – 00h</strong></li>
+                            <li><span>Domingo</span><strong>18h – 22h</strong></li>
+                            <li><span>Segunda</span><strong>Fechado</strong></li>
+                        </ul>
+                    </article>
+
+                    <article class="info-card">
+                        <header class="info-card-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                            <h3>Endereço</h3>
+                        </header>
+                        <address class="info-address">
+                            <p>Rua das Flores, 123 — Centro</p>
+                            <p>São Paulo — SP · CEP 01000-000</p>
+                            <p>Estacionamento conveniado ao lado.</p>
+                            <a href="https://maps.google.com/?q=Rua+das+Flores+123+Centro+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="info-map-link">Abrir rota no Google Maps →</a>
+                        </address>
+                    </article>
+
+                    <article class="info-card">
+                        <header class="info-card-header">
+                            <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72 12.84 12.84 0 0 0 .7 2.81 2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45 12.84 12.84 0 0 0 2.81.7A2 2 0 0 1 22 16.92z"></path></svg>
+                            <h3>Peça pelo WhatsApp</h3>
+                        </header>
+                        <p class="info-desc">Prefere tirar dúvida sobre ponto da carne ou entrega? Fale direto com nossa equipe no WhatsApp.</p>
+                        <a href="#cardapio" class="btn btn-whatsapp btn-block">Montar pedido acima</a>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="demo-footer" role="contentinfo">
+        <div class="container demo-footer-inner">
+            <strong>Brasa &amp; Brioche — Demonstração de Portfólio Omen</strong>
+            <span>Site demonstrativo feito para restaurantes e hamburguerias locais.</span>
+        </div>
+    </footer>
+
+    <nav class="mobile-bar" aria-label="Ações rápidas no celular">
+        <div class="mobile-bar-inner">
+            <a href="#horarios" class="mobile-bar-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"></circle><polyline points="12 6 12 12 16 14"></polyline></svg>
+                <span>Horários</span>
+            </a>
+            <a href="https://maps.google.com/?q=Rua+das+Flores+123+Centro+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>Mapa</span>
+            </a>
+            <a href="#order-summary" class="mobile-bar-btn mobile-bar-whatsapp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="9" cy="21" r="1"></circle><circle cx="20" cy="21" r="1"></circle><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"></path></svg>
+                <span>Pedido</span>
+            </a>
+        </div>
+    </nav>
+
+    <a href="#order-summary" class="whatsapp-float" aria-label="Ver resumo do pedido">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.454.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 9.86 9.86 0 0 1-.37-.377 10.47 10.47 0 0 1-.297-.222C8.167 18.896 5.833 16.43 4.249 13.33a9.925 9.925 0 0 1 0-1.417 9.79 9.79 0 0 1 5.03-1.377 9.9 9.9 0 0 1 1.377-.297 11.26 11.26 0 0 1 1.758.074c.372.15.743.373 1.041.607.725.568 1.478 1.489 1.758 2.06.199.372.199.744 0 1.116-.198.373-.745 1.421-1.758 2.06-.3.233-.67.456-1.04.606-.272.075-.725.075-1.516.075zm0 0"></path></svg>
+    </a>
+
+    <script src="./demos.js"></script>
+</body>
+</html>

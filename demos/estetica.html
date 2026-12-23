@@ -1,0 +1,373 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="AURA Pele & Bem-Estar — Clínica de estética orgânica. Catálogo de procedimentos, primeira visita sem pressa e pré-agendamento por turno.">
+    <title>AURA Pele &amp; Bem-Estar | Demo Omen</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,500;0,600;0,700;1,500;1,600&family=Nunito+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="./demos.css">
+    <link rel="stylesheet" href="./estetica.css">
+</head>
+<body class="has-mobile-bar">
+    <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+    <header class="demo-topbar" role="banner">
+        <div class="demo-topbar-inner">
+            <a href="../index.html" class="demo-topbar-brand" aria-label="Voltar para o site da Omen">
+                <span class="demo-topbar-arrow" aria-hidden="true">←</span>
+                <span>Voltar para a Omen</span>
+            </a>
+            <span class="demo-topbar-label">Projeto Demonstrativo — Portfólio Omen</span>
+            <a href="../index.html#contato" class="demo-topbar-cta">
+                Quero um site assim
+            </a>
+        </div>
+    </header>
+
+    <main id="conteudo-principal">
+        <section class="e-hero" aria-labelledby="hero-title">
+            <div class="container">
+                <div class="e-hero-grid">
+                    <div>
+                        <span class="e-hero-tag">Clínica de Estética Orgânica</span>
+                        <h1 id="hero-title" class="e-hero-title">AURA Pele &amp; Bem-Estar</h1>
+                        <p class="e-hero-subtitle">Cuidados gentis e conscientes para sua pele em um espaço pensado para você desacelerar. Atendimento individual, protocolos naturais e horários que cabem na sua rotina.</p>
+                        <div class="e-hero-trust">
+                            <span class="e-trust-pill">Avaliação gratuita na 1ª visita</span>
+                            <span class="e-trust-pill">Cosméticos orgânicos</span>
+                            <span class="e-trust-pill">Manhã, tarde e noite</span>
+                        </div>
+                        <div class="e-hero-actions">
+                            <a href="#procedimentos" class="btn btn-primary">Explorar procedimentos</a>
+                            <a href="#agendamento" class="btn btn-secondary">Pré-agendar visita</a>
+                        </div>
+                    </div>
+                    <div class="e-hero-media">
+                        <div class="e-hero-frame">
+                            <img src="../assets/demo-estetica.jpg" alt="Recepção serena da clínica AURA Pele e Bem-Estar com arcos em pedra travertino, iluminação natural suave e poltronas em tom areia">
+                        </div>
+                        <div class="e-hero-caption">
+                            <strong>Espaço AURA · Atendimento com hora marcada</strong>
+                            <span>Ambiente silencioso com apenas 1 cliente por sala</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="procedimentos" class="e-procedimentos" aria-labelledby="procedimentos-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-eyebrow">Menu de Cuidados</span>
+                    <h2 id="procedimentos-title" class="section-title">Procedimentos sob medida</h2>
+                    <p class="section-subtitle">Filtre por área do corpo para ver duração, valor e pré-agendar o tratamento ideal para o seu momento.</p>
+                </header>
+
+                <div class="filtro-container" role="group" aria-label="Filtrar procedimentos por categoria">
+                    <button type="button" class="filtro-btn" data-filter="todos" aria-pressed="true">Todos</button>
+                    <button type="button" class="filtro-btn" data-filter="rosto" aria-pressed="false">Rosto</button>
+                    <button type="button" class="filtro-btn" data-filter="corpo" aria-pressed="false">Corpo</button>
+                    <button type="button" class="filtro-btn" data-filter="maos" aria-pressed="false">Mãos e Pés</button>
+                </div>
+
+                <div class="procedure-grid" id="procedure-grid">
+                    <article class="procedure-card" data-category="rosto">
+                        <span class="procedure-badge">Rosto</span>
+                        <h3>Limpeza de Pele Profunda</h3>
+                        <p>Remoção cuidadosa de impurezas com vapor de ozônio, máscara calmante de camomila e hidratação equilibrante.</p>
+                        <div class="procedure-meta">
+                            <span>60 minutos</span>
+                            <span class="procedure-price">R$ 180</span>
+                        </div>
+                        <div class="procedure-card-actions">
+                            <button type="button" class="btn btn-outline btn-block btn-sm js-select-procedure" data-procedure="Limpeza de Pele Profunda">Pré-agendar este procedimento</button>
+                        </div>
+                    </article>
+
+                    <article class="procedure-card" data-category="rosto">
+                        <span class="procedure-badge">Rosto</span>
+                        <h3>Hidratação Facial Orgânica</h3>
+                        <p>Máscara botânica à base de aloe vera, rosa mosqueta e ácido hialurônico para devolver luminosidade e maciez imediata.</p>
+                        <div class="procedure-meta">
+                            <span>50 minutos</span>
+                            <span class="procedure-price">R$ 220</span>
+                        </div>
+                        <div class="procedure-card-actions">
+                            <button type="button" class="btn btn-outline btn-block btn-sm js-select-procedure" data-procedure="Hidratação Facial Orgânica">Pré-agendar este procedimento</button>
+                        </div>
+                    </article>
+
+                    <article class="procedure-card" data-category="rosto">
+                        <span class="procedure-badge">Rosto</span>
+                        <h3>Drenagem Facial Modeladora</h3>
+                        <p>Manobras suaves que ativam a circulação, reduzem o inchaço e realçam o contorno natural do rosto sem desconforto.</p>
+                        <div class="procedure-meta">
+                            <span>45 minutos</span>
+                            <span class="procedure-price">R$ 200</span>
+                        </div>
+                        <div class="procedure-card-actions">
+                            <button type="button" class="btn btn-outline btn-block btn-sm js-select-procedure" data-procedure="Drenagem Facial Modeladora">Pré-agendar este procedimento</button>
+                        </div>
+                    </article>
+
+                    <article class="procedure-card" data-category="corpo">
+                        <span class="procedure-badge">Corpo</span>
+                        <h3>Massagem Relaxante Sueca</h3>
+                        <p>Movimentos longos e fluidos com óleo essencial puro de lavanda para aliviar tensões musculares e restaurar o sono.</p>
+                        <div class="procedure-meta">
+                            <span>60 minutos</span>
+                            <span class="procedure-price">R$ 250</span>
+                        </div>
+                        <div class="procedure-card-actions">
+                            <button type="button" class="btn btn-outline btn-block btn-sm js-select-procedure" data-procedure="Massagem Relaxante Sueca">Pré-agendar este procedimento</button>
+                        </div>
+                    </article>
+
+                    <article class="procedure-card" data-category="corpo">
+                        <span class="procedure-badge">Corpo</span>
+                        <h3>Drenagem Linfática Corporal</h3>
+                        <p>Técnica manual leve e rítmica que estimula o sistema linfático, reduz retenção de líquidos e traz sensação de leveza.</p>
+                        <div class="procedure-meta">
+                            <span>50 minutos</span>
+                            <span class="procedure-price">R$ 230</span>
+                        </div>
+                        <div class="procedure-card-actions">
+                            <button type="button" class="btn btn-outline btn-block btn-sm js-select-procedure" data-procedure="Drenagem Linfática Corporal">Pré-agendar este procedimento</button>
+                        </div>
+                    </article>
+
+                    <article class="procedure-card" data-category="corpo">
+                        <span class="procedure-badge">Corpo</span>
+                        <h3>Esfoliação Corporal Aromática</h3>
+                        <p>Renovação suave com sais minerais e óleos vegetais prensados a frio, finalizada com hidratação corporal completa.</p>
+                        <div class="procedure-meta">
+                            <span>40 minutos</span>
+                            <span class="procedure-price">R$ 190</span>
+                        </div>
+                        <div class="procedure-card-actions">
+                            <button type="button" class="btn btn-outline btn-block btn-sm js-select-procedure" data-procedure="Esfoliação Corporal Aromática">Pré-agendar este procedimento</button>
+                        </div>
+                    </article>
+
+                    <article class="procedure-card" data-category="maos">
+                        <span class="procedure-badge">Mãos e Pés</span>
+                        <h3>Manicure Spa Express</h3>
+                        <p>Cuidado delicado das cutículas, hidratação com manteiga de karité e esmaltação com fórmulas hipoalergênicas.</p>
+                        <div class="procedure-meta">
+                            <span>35 minutos</span>
+                            <span class="procedure-price">R$ 65</span>
+                        </div>
+                        <div class="procedure-card-actions">
+                            <button type="button" class="btn btn-outline btn-block btn-sm js-select-procedure" data-procedure="Manicure Spa Express">Pré-agendar este procedimento</button>
+                        </div>
+                    </article>
+
+                    <article class="procedure-card" data-category="maos">
+                        <span class="procedure-badge">Mãos e Pés</span>
+                        <h3>Pedicure Relaxante</h3>
+                        <p>Escalda-pés morno com ervas, hidratação profunda, esmaltação e massagem relaxante nos pés e panturrilhas.</p>
+                        <div class="procedure-meta">
+                            <span>50 minutos</span>
+                            <span class="procedure-price">R$ 95</span>
+                        </div>
+                        <div class="procedure-card-actions">
+                            <button type="button" class="btn btn-outline btn-block btn-sm js-select-procedure" data-procedure="Pedicure Relaxante">Pré-agendar este procedimento</button>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <section class="e-visita" aria-labelledby="visita-title">
+            <div class="container">
+                <div class="visita-card">
+                    <div class="visita-copy">
+                        <span class="section-eyebrow">Nosso Jeito de Cuidar</span>
+                        <h2 id="visita-title">Sua primeira visita sem pressa</h2>
+                        <p>Na AURA, não trabalhamos com atendimento corrido nem pacotes empurrados. Na sua primeira visita, nossa especialista analisa sua pele com calma, escuta sua rotina e recomenda apenas o que faz sentido para você.</p>
+                    </div>
+                    <ul class="visita-lista">
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Avaliação de pele gratuita na primeira visita
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Cosméticos orgânicos, veganos e dermatologicamente testados
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Salas individuais silenciosas com chá natural à vontade
+                        </li>
+                        <li>
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><polyline points="20 6 9 17 4 12"></polyline></svg>
+                            Horários flexíveis de terça a sábado (manhã, tarde e noite)
+                        </li>
+                    </ul>
+                </div>
+            </div>
+        </section>
+
+        <section class="e-faq" aria-labelledby="faq-title">
+            <div class="container">
+                <header class="section-header">
+                    <span class="section-eyebrow">Transparência</span>
+                    <h2 id="faq-title" class="section-title">Dúvidas frequentes</h2>
+                    <p class="section-subtitle">Tudo o que você precisa saber antes da sua primeira sessão.</p>
+                </header>
+                <div class="accordion-container">
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq1">
+                            Qual o valor da primeira consulta?
+                        </button>
+                        <div class="accordion-panel" id="faq1" hidden>
+                            <p>A avaliação de pele na primeira visita é gratuita e sem compromisso. Cada procedimento tem valor claro informado antes do atendimento.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq2">
+                            Os produtos funcionam para pele sensível?
+                        </button>
+                        <div class="accordion-panel" id="faq2" hidden>
+                            <p>Sim. Trabalhamos com linhas orgânicas, sem fragrâncias sintéticas agressivas, adaptadas para peles sensíveis ou reativas.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq3">
+                            Preciso agendar com antecedência?
+                        </button>
+                        <div class="accordion-panel" id="faq3" hidden>
+                            <p>Recomendamos o pré-agendamento abaixo para garantir a sala reservada no seu turno preferido.</p>
+                        </div>
+                    </div>
+                    <div class="accordion-item">
+                        <button type="button" class="accordion-trigger" aria-expanded="false" aria-controls="faq4">
+                            Posso reagendar se tiver algum imprevisto?
+                        </button>
+                        <div class="accordion-panel" id="faq4" hidden>
+                            <p>Claro. Basta avisar pelo WhatsApp com pelo menos 4 horas de antecedência que remarcamos sem custo.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <section id="agendamento" class="e-agendamento" aria-labelledby="agendamento-title">
+            <div class="container">
+                <div class="agendamento-card">
+                    <h2 id="agendamento-title">Pré-Agendamento</h2>
+                    <p class="agendamento-desc">Escolha o procedimento e o melhor turno. Preparamos sua mensagem pronta para confirmar o horário no WhatsApp.</p>
+
+                    <div id="agend-error-global" class="form-error-global" hidden role="alert" aria-live="assertive"></div>
+
+                    <form id="agendamento-form" novalidate>
+                        <div class="form-field">
+                            <label for="agend-procedimento" class="form-label">Procedimento desejado <span class="required" aria-hidden="true">*</span></label>
+                            <select id="agend-procedimento" name="procedimento" class="form-select" required>
+                                <option value="">Escolha um procedimento</option>
+                                <option value="Limpeza de Pele Profunda">Limpeza de Pele Profunda — R$ 180 (60 min)</option>
+                                <option value="Hidratação Facial Orgânica">Hidratação Facial Orgânica — R$ 220 (50 min)</option>
+                                <option value="Drenagem Facial Modeladora">Drenagem Facial Modeladora — R$ 200 (45 min)</option>
+                                <option value="Massagem Relaxante Sueca">Massagem Relaxante Sueca — R$ 250 (60 min)</option>
+                                <option value="Drenagem Linfática Corporal">Drenagem Linfática Corporal — R$ 230 (50 min)</option>
+                                <option value="Esfoliação Corporal Aromática">Esfoliação Corporal Aromática — R$ 190 (40 min)</option>
+                                <option value="Manicure Spa Express">Manicure Spa Express — R$ 65 (35 min)</option>
+                                <option value="Pedicure Relaxante">Pedicure Relaxante — R$ 95 (50 min)</option>
+                            </select>
+                            <div class="form-error" id="error-agend-procedimento" aria-live="polite" hidden></div>
+                        </div>
+
+                        <div class="form-field">
+                            <span class="form-label">Turno preferido <span class="required" aria-hidden="true">*</span></span>
+                            <div class="turno-group" role="radiogroup" aria-label="Turno preferido">
+                                <label class="turno-btn" data-active="false">
+                                    <input type="radio" name="turno" value="Manhã" required>
+                                    Manhã (9h–12h)
+                                </label>
+                                <label class="turno-btn" data-active="false">
+                                    <input type="radio" name="turno" value="Tarde" required>
+                                    Tarde (13h–17h)
+                                </label>
+                                <label class="turno-btn" data-active="false">
+                                    <input type="radio" name="turno" value="Noite" required>
+                                    Noite (18h–20h)
+                                </label>
+                            </div>
+                            <div class="form-error" id="error-agend-turno" aria-live="polite" hidden></div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="agend-nome" class="form-label">Seu nome <span class="required" aria-hidden="true">*</span></label>
+                            <input type="text" id="agend-nome" name="nome" class="form-input" required autocomplete="name" placeholder="Ex.: Maria Clara">
+                            <div class="form-error" id="error-agend-nome" aria-live="polite" hidden></div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="agend-whatsapp" class="form-label">WhatsApp com DDD <span class="required" aria-hidden="true">*</span></label>
+                            <input type="tel" id="agend-whatsapp" name="whatsapp" class="form-input" required autocomplete="tel" inputmode="tel" maxlength="15" placeholder="(11) 99999-9999">
+                            <div class="form-error" id="error-agend-whatsapp" aria-live="polite" hidden></div>
+                        </div>
+
+                        <div class="form-field">
+                            <label for="agend-mensagem" class="form-label">Observações (opcional)</label>
+                            <textarea id="agend-mensagem" name="mensagem" class="form-textarea" rows="3" maxlength="1000" placeholder="Alergias, dia preferido da semana ou dúvidas..."></textarea>
+                        </div>
+
+                        <div class="form-actions">
+                            <button type="submit" class="btn btn-whatsapp btn-block" id="btn-agend-submit">
+                                Gerar link do WhatsApp
+                            </button>
+                        </div>
+                    </form>
+
+                    <div id="agend-result" hidden class="demo-result-box" role="status" aria-live="polite">
+                        <div class="success-icon" aria-hidden="true">
+                            <svg width="34" height="34" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M22 11.08V12a10 10 0 1 1-5.93-9.14"></path><polyline points="22 4 12 14.01 9 11.01"></polyline></svg>
+                        </div>
+                        <h3>Pré-agendamento pronto!</h3>
+                        <p>Clique abaixo para abrir o WhatsApp com o procedimento e turno já preenchidos.</p>
+                        <div class="demo-result-actions">
+                            <a id="agend-whatsapp-link" href="#agendamento" class="btn btn-whatsapp btn-block" target="_blank" rel="noopener noreferrer">Confirmar no WhatsApp da AURA</a>
+                            <button type="button" id="agend-reset-btn" class="btn btn-secondary btn-block">Fazer outro pré-agendamento</button>
+                        </div>
+                        <p class="demo-result-note">A clínica confirma o dia exato diretamente na conversa.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="demo-footer" role="contentinfo">
+        <div class="container demo-footer-inner">
+            <strong>AURA Pele &amp; Bem-Estar — Demonstração de Portfólio Omen</strong>
+            <span>Site demonstrativo feito para clínicas e estúdios de estética locais.</span>
+        </div>
+    </footer>
+
+    <nav class="mobile-bar" aria-label="Ações rápidas no celular">
+        <div class="mobile-bar-inner">
+            <a href="#procedimentos" class="mobile-bar-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><line x1="8" y1="6" x2="21" y2="6"></line><line x1="8" y1="12" x2="21" y2="12"></line><line x1="8" y1="18" x2="21" y2="18"></line><line x1="3" y1="6" x2="3.01" y2="6"></line><line x1="3" y1="12" x2="3.01" y2="12"></line><line x1="3" y1="18" x2="3.01" y2="18"></line></svg>
+                <span>Serviços</span>
+            </a>
+            <a href="https://maps.google.com/?q=Jardins+Sao+Paulo" target="_blank" rel="noopener noreferrer" class="mobile-bar-btn">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z"></path><circle cx="12" cy="10" r="3"></circle></svg>
+                <span>Mapa</span>
+            </a>
+            <a href="#agendamento" class="mobile-bar-btn mobile-bar-whatsapp">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="4" width="18" height="18" rx="2" ry="2"></rect><line x1="16" y1="2" x2="16" y2="6"></line><line x1="8" y1="2" x2="8" y2="6"></line><line x1="3" y1="10" x2="21" y2="10"></line></svg>
+                <span>Agendar</span>
+            </a>
+        </div>
+    </nav>
+
+    <a href="#agendamento" class="whatsapp-float" aria-label="Ir para o pré-agendamento">
+        <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.454.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 9.86 9.86 0 0 1-.37-.377 10.47 10.47 0 0 1-.297-.222C8.167 18.896 5.833 16.43 4.249 13.33a9.925 9.925 0 0 1 0-1.417 9.79 9.79 0 0 1 5.03-1.377 9.9 9.9 0 0 1 1.377-.297 11.26 11.26 0 0 1 1.758.074c.372.15.743.373 1.041.607.725.568 1.478 1.489 1.758 2.06.199.372.199.744 0 1.116-.198.373-.745 1.421-1.758 2.06-.3.233-.67.456-1.04.606-.272.075-.725.075-1.516.075zm0 0"></path></svg>
+    </a>
+
+    <script src="./demos.js"></script>
+</body>
+</html>
