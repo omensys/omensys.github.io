@@ -367,6 +367,18 @@
         origem: String(fd.get('origem') || 'site-oficial'),
       };
 
+      const isStaticHost =
+        window.location.protocol === 'file:' ||
+        window.location.hostname.endsWith('github.io');
+
+      if (isStaticHost) {
+        showSuccess(buildDirectWhatsappUrl(payload));
+        submitBtn.disabled = false;
+        show(btnText);
+        hide(btnLoader);
+        return;
+      }
+
       try {
         const resp = await fetch('/api/leads', {
           method: 'POST',
@@ -400,7 +412,19 @@
     });
   }
 
+  // ============================================================
+  // Header: fundo sólido após rolar
+  // ============================================================
+  function initHeaderScroll() {
+    const header = $('.site-header');
+    if (!header) return;
+    const update = () => header.classList.toggle('is-scrolled', window.scrollY > 12);
+    update();
+    window.addEventListener('scroll', update, { passive: true });
+  }
+
   document.addEventListener('DOMContentLoaded', () => {
+    initHeaderScroll();
     initMobileNav();
     initScrollReveal();
     initScrollSpy();

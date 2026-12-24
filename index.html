@@ -4,22 +4,45 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover">
   <meta name="theme-color" content="#0D0A1A">
+  <meta name="color-scheme" content="dark">
   <meta name="description" content="Omen — Sites rápidos e profissionais para negócios locais. Você vê a prévia pronta no celular antes de pagar.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Omen — Sites que fazem seu negócio parecer líder no celular">
+  <meta property="og:description" content="Design sob medida, carregamento leve e caminho direto para o WhatsApp. Veja a prévia pronta antes de pagar.">
+  <meta property="og:image" content="https://omensys.github.io/assets/banner-escuro.png">
+  <meta property="og:url" content="https://omensys.github.io/">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Omen — Sites que transformam visitas em conversas no WhatsApp</title>
   <link rel="icon" href="./assets/avatar-escuro.png">
   <link rel="apple-touch-icon" href="./assets/avatar-escuro.png">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@600;700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@500&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+  <link rel="preload" as="image" href="./assets/shots/restaurante-desk.webp" type="image/webp">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
+  <canvas class="dots-ambient" aria-hidden="true"></canvas>
   <a href="#conteudo-principal" class="skip-link">Pular para o conteúdo principal</a>
+
+  <!-- Símbolo da marca (reutilizado no header e rodapé) -->
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="omen-mark" viewBox="0 0 32 32">
+      <path d="M16 4.2V2.4c0-.9.6-1.3 1.5-1.1" fill="none" stroke="#6D4BB5" stroke-width="1.5" stroke-linecap="round"/>
+      <path d="M16 4C11 9.6 6.8 15 6.8 22v5h18.4v-5C25.2 15 21 9.6 16 4Z" fill="#4B2E83"/>
+      <path d="M16 4c2.6 4 4.2 8 4.6 12.6L25.2 22C25.2 15 21 9.6 16 4Z" fill="#3A2368"/>
+      <path d="M16 10.6c-2.9 3.3-4.6 6.6-4.6 10.4V26h9.2v-5c0-3.8-1.7-7.1-4.6-10.4Z" fill="#0D0A1A"/>
+      <path d="m13.1 20.2 1.9 1m3.9-1-1.9 1" stroke="#E63946" stroke-width="1.5" stroke-linecap="round"/>
+      <rect x="6.8" y="26" width="18.4" height="3.2" fill="#6D4BB5"/>
+      <circle cx="16" cy="27.6" r=".95" fill="none" stroke="#E63946" stroke-width=".7"/>
+    </symbol>
+  </svg>
 
   <header class="site-header" role="banner">
     <div class="container header-inner">
       <a href="#topo" class="brand" aria-label="Omen — Início">
-        <img src="./assets/logo-escuro.png" alt="Omen" class="logo-img" width="69" height="30">
+        <svg class="brand-mark" width="30" height="30" aria-hidden="true"><use href="#omen-mark"/></svg>
+        <span class="brand-word">OMEN</span>
       </a>
 
       <button
@@ -35,7 +58,7 @@
       <nav id="nav-drawer" class="site-nav" aria-label="Navegação principal">
         <ul class="nav-list">
           <li><a href="#demos" class="nav-link">Portfólio</a></li>
-          <li><a href="#servicos" class="nav-link">Serviços</a></li>
+          <li><a href="#servicos" class="nav-link">Pacotes</a></li>
           <li><a href="#como-funciona" class="nav-link">Processo</a></li>
           <li><a href="#faq" class="nav-link">FAQ</a></li>
           <li>
@@ -47,77 +70,93 @@
   </header>
 
   <main id="conteudo-principal">
-    <!-- Hero assimétrico -->
+    <!-- Hero -->
     <section id="topo" class="hero" aria-labelledby="hero-title">
       <div class="hero-glow" aria-hidden="true"></div>
       <div class="container hero-grid">
         <div class="hero-copy">
           <div class="status-pill">
             <span class="status-dot" aria-hidden="true"></span>
-            <span>Estúdio Web · Prévia pronta antes de pagar</span>
+            <span>Estúdio web · Agenda aberta para novos projetos</span>
           </div>
           <h1 id="hero-title" class="hero-title">
-            Sites que fazem seu negócio parecer líder no celular.
+            Sites que fazem seu negócio parecer <span class="text-gradient">líder</span> no celular.
           </h1>
           <p class="hero-lead">
             Design sob medida, carregamento leve e caminho direto para o WhatsApp.
-            Sem mensalidade oculta e sem enrolação técnica para quem precisa vender hoje.
+            Você vê a prévia pronta no seu celular <strong>antes de pagar qualquer valor</strong>.
           </p>
           <div class="hero-actions">
-            <a href="#demos" class="btn btn-primary">
-              <span>Ver demos ao vivo</span>
+            <a href="#contato" class="btn btn-primary btn-lg">
+              <span>Quero minha prévia grátis</span>
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
             </a>
-            <a href="#contato" class="btn btn-whatsapp">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg>
-              <span>Pedir prévia no WhatsApp</span>
+            <a href="#demos" class="btn btn-ghost btn-lg">
+              <span>Ver demos ao vivo</span>
             </a>
           </div>
           <dl class="hero-proof">
             <div class="proof-item">
-              <dt>3 demos</dt>
-              <dd>Navegáveis agora</dd>
-            </div>
-            <div class="proof-item">
-              <dt>2 a 5 dias</dt>
-              <dd>Prazo típico de entrega</dd>
-            </div>
-            <div class="proof-item">
               <dt>R$ 0</dt>
-              <dd>Hospedagem grátis disponível</dd>
+              <dd>para ver sua prévia</dd>
+            </div>
+            <div class="proof-item">
+              <dt>2–5 dias</dt>
+              <dd>do briefing ao ar</dd>
+            </div>
+            <div class="proof-item">
+              <dt>100%</dt>
+              <dd>pensado para celular</dd>
             </div>
           </dl>
         </div>
 
-        <div class="hero-visual">
-          <div class="device-frame">
-            <div class="device-bar" aria-hidden="true">
-              <span class="device-dots"><i></i><i></i><i></i></span>
-              <span class="device-url">omen.studio/previa</span>
-            </div>
-            <div class="device-screen">
+        <div class="hero-visual dots-stage" aria-hidden="true">
+          <div class="showcase">
+            <div class="browser-frame">
+              <div class="browser-bar">
+                <span class="browser-dots"><i></i><i></i><i></i></span>
+                <span class="browser-url">
+                  <svg width="11" height="11" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="11" width="16" height="10" rx="2"/><path d="M8 11V7a4 4 0 0 1 8 0v4"/></svg>
+                  brasaebrioche.com.br
+                </span>
+              </div>
               <img
-                src="./assets/banner-escuro.png"
-                alt="Identidade visual do estúdio Omen"
-                width="1200"
-                height="400"
+                src="./assets/shots/restaurante-desk.webp"
+                alt=""
+                width="1280"
+                height="800"
+                loading="eager"
+                fetchpriority="high"
+                decoding="async"
+              >
+            </div>
+            <div class="phone-frame">
+              <span class="phone-notch"></span>
+              <img
+                src="./assets/shots/estetica-mob.webp"
+                alt=""
+                width="780"
+                height="1688"
                 loading="eager"
                 decoding="async"
               >
             </div>
-          </div>
-          <div class="spec-grid">
-            <div class="spec-chip">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg>
+            <div class="float-chip chip-top">
+              <span class="chip-icon chip-icon-green">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="m20 6-11 11-5-5"/></svg>
+              </span>
               <div>
-                <strong>Mobile-first</strong>
-                <span>Sem cortes nem zoom</span>
+                <strong>Prévia aprovada</strong>
+                <span>Antes de qualquer pagamento</span>
               </div>
             </div>
-            <div class="spec-chip">
-              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg>
+            <div class="float-chip chip-bottom">
+              <span class="chip-icon chip-icon-wa">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor"><use href="#wa-glyph"/></svg>
+              </span>
               <div>
-                <strong>WhatsApp direto</strong>
+                <strong>Novo pedido no WhatsApp</strong>
                 <span>Mensagem já preenchida</span>
               </div>
             </div>
@@ -126,24 +165,40 @@
       </div>
     </section>
 
-    <!-- Capítulo 1: Problema -> Solução -->
+    <!-- Faixa de nichos -->
+    <section class="niche-band" aria-label="Nichos atendidos">
+      <div class="container">
+        <p class="niche-label">Feito para negócios locais como</p>
+      </div>
+      <div class="marquee">
+        <ul class="marquee-track">
+          <li>Barbearias</li><li>Clínicas de estética</li><li>Odontologia</li><li>Restaurantes &amp; delivery</li><li>Advocacia</li><li>Salões de beleza</li><li>Oficinas</li><li>Pet shops</li><li>Academias</li><li>Consultórios</li>
+        </ul>
+        <ul class="marquee-track" aria-hidden="true">
+          <li>Barbearias</li><li>Clínicas de estética</li><li>Odontologia</li><li>Restaurantes &amp; delivery</li><li>Advocacia</li><li>Salões de beleza</li><li>Oficinas</li><li>Pet shops</li><li>Academias</li><li>Consultórios</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Problema -> Solução -->
     <section class="section compare-section" aria-labelledby="compare-title">
       <div class="container">
         <header class="section-header reveal">
           <span class="eyebrow">Por que mudar agora</span>
-          <h2 id="compare-title" class="section-title">A primeira impressão acontece no celular em menos de 3 segundos</h2>
+          <h2 id="compare-title" class="section-title">A primeira impressão acontece no celular — em menos de 3 segundos</h2>
+          <p class="section-subtitle">Quem procura seu serviço decide rápido. Um site bonito e direto transforma essa visita em conversa.</p>
         </header>
 
         <div class="compare-grid reveal">
           <article class="compare-card compare-bad">
             <div class="compare-head">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m15 9-6 6"/><path d="m9 9 6 6"/></svg>
-              <h3>Sem site ou link improvisado</h3>
+              <h3>Sem site ou com link improvisado</h3>
             </div>
             <ul class="compare-list">
               <li>Cliente cai no Instagram e não acha endereço, horário ou preço rápido.</li>
               <li>Página lenta, cortando nas laterais e com botão difícil de tocar.</li>
-              <li>Pessoa pergunta no direct, espera resposta e fecha com o concorrente.</li>
+              <li>A pessoa pergunta no direct, espera resposta e fecha com o concorrente.</li>
               <li>Aparência genérica que obriga você a brigar só por preço.</li>
             </ul>
           </article>
@@ -151,12 +206,12 @@
           <article class="compare-card compare-good">
             <div class="compare-head">
               <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="12" cy="12" r="10"/><path d="m9 12 2 2 4-4"/></svg>
-              <h3>Com a Omen</h3>
+              <h3>Com um site Omen</h3>
             </div>
             <ul class="compare-list">
               <li>Tudo claro na primeira tela: o que você faz, diferenciais e contato.</li>
-              <li>Layout pensado para o polegar no celular, carregamento enxuto e limpo.</li>
-              <li>Botão e formulário levam o lead com a mensagem pronta direto ao WhatsApp.</li>
+              <li>Layout pensado para o polegar, carregamento enxuto e visual limpo.</li>
+              <li>Botões e formulário levam o cliente com a mensagem pronta ao WhatsApp.</li>
               <li>Visual exclusivo para o seu nicho — e prévia aprovada antes do pagamento.</li>
             </ul>
           </article>
@@ -164,32 +219,31 @@
       </div>
     </section>
 
-    <!-- Capítulo 2: Portfólio Bento (3 demos reais) -->
+    <!-- Portfólio -->
     <section id="demos" class="section section-alt" aria-labelledby="demos-title">
       <div class="container">
         <header class="section-header reveal">
           <span class="eyebrow">Portfólio navegável</span>
           <h2 id="demos-title" class="section-title">3 demos reais, 3 nichos diferentes</h2>
-          <p class="section-subtitle">Abra qualquer projeto abaixo e teste no celular. Cada demo tem identidade visual, ritmo e fluxo próprios.</p>
+          <p class="section-subtitle">Abra qualquer projeto e teste no celular. Cada demo tem identidade visual, ritmo e fluxo próprios — como o seu também terá.</p>
         </header>
 
         <div class="bento-grid reveal">
           <article class="demo-card demo-featured">
             <a href="./demos/restaurante.html" class="demo-media-link" aria-label="Abrir demo Brasa &amp; Brioche">
-              <img
-                src="./assets/demo-restaurante.jpg"
-                alt="Ambiente e hambúrguer artesanal da demo Brasa e Brioche"
-                width="1200"
-                height="750"
-                loading="lazy"
-                decoding="async"
-              >
+              <picture>
+                <source srcset="./assets/demo-restaurante.webp" type="image/webp">
+                <img src="./assets/demo-restaurante.jpg" alt="Hambúrguer artesanal da demo Brasa e Brioche" width="1200" height="750" loading="lazy" decoding="async">
+              </picture>
               <span class="demo-badge">Cardápio + Pedido WhatsApp</span>
             </a>
             <div class="demo-body">
               <span class="demo-niche">Restaurante · Hamburgueria · Delivery</span>
               <h3>Brasa &amp; Brioche</h3>
               <p>Cardápio organizado por abas, seleção rápida de itens com resumo automático e pedido enviado pronto no WhatsApp — sem pagar comissão de aplicativo.</p>
+              <ul class="demo-tags" aria-label="Recursos">
+                <li>Cardápio em abas</li><li>Carrinho</li><li>Pedido no WhatsApp</li>
+              </ul>
               <a href="./demos/restaurante.html" class="demo-cta">
                 <span>Navegar na demo</span>
                 <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg>
@@ -199,14 +253,10 @@
 
           <article class="demo-card">
             <a href="./demos/estetica.html" class="demo-media-link" aria-label="Abrir demo AURA Pele &amp; Bem-Estar">
-              <img
-                src="./assets/demo-estetica.jpg"
-                alt="Recepção serena da clínica estética AURA Pele e Bem-Estar"
-                width="1200"
-                height="750"
-                loading="lazy"
-                decoding="async"
-              >
+              <picture>
+                <source srcset="./assets/demo-estetica.webp" type="image/webp">
+                <img src="./assets/demo-estetica.jpg" alt="Recepção serena da clínica estética AURA Pele e Bem-Estar" width="1200" height="750" loading="lazy" decoding="async">
+              </picture>
               <span class="demo-badge">Agendamento guiado</span>
             </a>
             <div class="demo-body">
@@ -222,14 +272,10 @@
 
           <article class="demo-card">
             <a href="./demos/advocacia.html" class="demo-media-link" aria-label="Abrir demo Monteiro &amp; Azevedo">
-              <img
-                src="./assets/demo-advocacia.jpg"
-                alt="Sala executiva da demo Monteiro e Azevedo Advocacia"
-                width="1200"
-                height="750"
-                loading="lazy"
-                decoding="async"
-              >
+              <picture>
+                <source srcset="./assets/demo-advocacia.webp" type="image/webp">
+                <img src="./assets/demo-advocacia.jpg" alt="Sala executiva da demo Monteiro e Azevedo Advocacia" width="1200" height="750" loading="lazy" decoding="async">
+              </picture>
               <span class="demo-badge">Autoridade institucional</span>
             </a>
             <div class="demo-body">
@@ -246,8 +292,50 @@
       </div>
     </section>
 
-    <!-- Capítulo 3: Serviços & Preços Transparentes -->
-    <section id="servicos" class="section" aria-labelledby="servicos-title">
+    <!-- Diferenciais -->
+    <section class="section" aria-labelledby="diferenciais-title">
+      <div class="container">
+        <header class="section-header reveal">
+          <span class="eyebrow">O que vem em todo projeto</span>
+          <h2 id="diferenciais-title" class="section-title">Acabamento de agência, preço de negócio local</h2>
+        </header>
+        <ul class="feature-grid reveal">
+          <li class="feature-card">
+            <span class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></svg></span>
+            <h3>Mobile-first de verdade</h3>
+            <p>Desenhado primeiro para o celular: sem cortes, sem zoom e com botões confortáveis para o polegar.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13 2 3 14h9l-1 8 10-12h-9l1-8z"/></svg></span>
+            <h3>Leve e rápido</h3>
+            <p>Imagens otimizadas e código enxuto para abrir rápido até no 4G fraco.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M21 11.5a8.38 8.38 0 0 1-.9 3.8 8.5 8.5 0 0 1-7.6 4.7 8.38 8.38 0 0 1-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 0 1-.9-3.8 8.5 8.5 0 0 1 4.7-7.6 8.38 8.38 0 0 1 3.8-.9h.5a8.48 8.48 0 0 1 8 8v.5z"/></svg></span>
+            <h3>WhatsApp no centro</h3>
+            <p>Cada botão leva o cliente para a conversa com a mensagem pronta, sem atrito.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg></span>
+            <h3>HTTPS e segurança</h3>
+            <p>Publicação com cadeado de segurança e boas práticas contra vazamento de dados.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.3-4.3"/></svg></span>
+            <h3>Pronto para o Google</h3>
+            <p>Títulos, descrição e estrutura que ajudam seu negócio a ser encontrado na busca local.</p>
+          </li>
+          <li class="feature-card">
+            <span class="feature-icon"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 20h9"/><path d="M16.5 3.5a2.12 2.12 0 0 1 3 3L7 19l-4 1 1-4Z"/></svg></span>
+            <h3>Identidade exclusiva</h3>
+            <p>Cores, fotos e tom de voz do seu negócio. Nada de modelo genérico repetido.</p>
+          </li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Pacotes -->
+    <section id="servicos" class="section section-alt" aria-labelledby="servicos-title">
       <div class="container">
         <header class="section-header reveal">
           <span class="eyebrow">Pacotes diretos</span>
@@ -256,57 +344,33 @@
         </header>
 
         <div class="pricing-grid reveal">
-          <article class="price-card price-featured">
-            <span class="price-tag">Mais pedido</span>
-            <h3>Página Express</h3>
-            <p class="price-value"><small>A partir de</small> <strong>R$ 99</strong></p>
-            <p class="price-desc">Página única direta para o WhatsApp com apresentação, serviços, horários e botão fixo sempre acessível no celular.</p>
-            <ul class="price-list">
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Visual sob medida para seu negócio</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Link pronto para bio do Instagram</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>WhatsApp com mensagem já preenchida</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Publicação grátis ou arquivos prontos</span>
-              </li>
-            </ul>
-            <p class="price-time">Prazo típico: 2 a 3 dias úteis</p>
-            <a href="#contato" class="btn btn-primary btn-block" data-select-project="landing-page">Pedir Página Express</a>
-          </article>
-
           <article class="price-card">
             <h3>Revisão Mobile</h3>
             <p class="price-value"><small>A partir de</small> <strong>R$ 120</strong></p>
             <p class="price-desc">Já tem site, mas está lento ou desalinhado no celular? Ajustamos layout, velocidade, botões e formulário.</p>
             <ul class="price-list">
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Correção de tela cortando no celular</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Imagens otimizadas e carregamento leve</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Botões e formulário conferidos</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Resumo objetivo do que foi ajustado</span>
-              </li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Correção de tela cortando no celular</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Imagens otimizadas e carregamento leve</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Botões e formulário conferidos</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Resumo objetivo do que foi ajustado</span></li>
             </ul>
             <p class="price-time">Prazo típico: 1 a 2 dias úteis</p>
             <a href="#contato" class="btn btn-secondary btn-block" data-select-project="revisao-mobile">Quero revisar meu site</a>
+          </article>
+
+          <article class="price-card price-featured">
+            <span class="price-tag">Mais escolhido para começar</span>
+            <h3>Página Express</h3>
+            <p class="price-value"><small>A partir de</small> <strong>R$ 99</strong></p>
+            <p class="price-desc">Página única direta para o WhatsApp com apresentação, serviços, horários e botão fixo sempre acessível no celular.</p>
+            <ul class="price-list">
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Visual sob medida para seu negócio</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Link pronto para a bio do Instagram</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>WhatsApp com mensagem já preenchida</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Publicação grátis com HTTPS</span></li>
+            </ul>
+            <p class="price-time">Prazo típico: 2 a 3 dias úteis</p>
+            <a href="#contato" class="btn btn-primary btn-block" data-select-project="landing-page">Pedir Página Express</a>
           </article>
 
           <article class="price-card">
@@ -314,32 +378,27 @@
             <p class="price-value"><small>A partir de</small> <strong>R$ 350</strong></p>
             <p class="price-desc">Estrutura completa para clínicas, escritórios, oficinas e lojas que precisam transmitir mais autoridade e confiança.</p>
             <ul class="price-list">
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Até 4 seções completas ou multipágina</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Formulário, WhatsApp, mapa e FAQ</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>Base de SEO local para busca no Google</span>
-              </li>
-              <li>
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>
-                <span>2 rodadas de ajuste dentro do escopo</span>
-              </li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Até 4 seções completas ou multipágina</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Formulário, WhatsApp, mapa e FAQ</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>Base de SEO local para busca no Google</span></li>
+              <li><svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg><span>2 rodadas de ajuste dentro do escopo</span></li>
             </ul>
             <p class="price-time">Prazo típico: 3 a 5 dias úteis</p>
             <a href="#contato" class="btn btn-secondary btn-block" data-select-project="site-institucional">Solicitar orçamento</a>
           </article>
         </div>
+
+        <div class="guarantee reveal">
+          <span class="guarantee-icon" aria-hidden="true">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/><path d="m9 12 2 2 4-4"/></svg>
+          </span>
+          <p><strong>Risco zero para você:</strong> montamos a prévia primeiro. Se não gostar, você não paga nada.</p>
+        </div>
       </div>
     </section>
 
     <!-- Processo -->
-    <section id="como-funciona" class="section section-alt" aria-labelledby="processo-title">
+    <section id="como-funciona" class="section" aria-labelledby="processo-title">
       <div class="container">
         <header class="section-header reveal">
           <span class="eyebrow">Processo simples</span>
@@ -367,7 +426,7 @@
     </section>
 
     <!-- FAQ -->
-    <section id="faq" class="section" aria-labelledby="faq-title">
+    <section id="faq" class="section section-alt" aria-labelledby="faq-title">
       <div class="container container-narrow">
         <header class="section-header reveal">
           <span class="eyebrow">Dúvidas frequentes</span>
@@ -381,7 +440,7 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <div class="faq-panel" id="faq-panel-1" role="region" aria-labelledby="faq-btn-1" hidden>
-              <p>Não necessariamente. Para páginas estáticas rápidas conseguimos publicar em hospedagem gratuita com HTTPS. Se você quiser domínio próprio (<code>.com.br</code>), paga apenas o registro anual direto no seu nome.</p>
+              <p>Não necessariamente. Para páginas rápidas conseguimos publicar em hospedagem gratuita com HTTPS. Se quiser domínio próprio (<code>.com.br</code>), você paga apenas o registro anual, direto no seu nome.</p>
             </div>
           </div>
 
@@ -391,7 +450,17 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <div class="faq-panel" id="faq-panel-2" role="region" aria-labelledby="faq-btn-2" hidden>
-              <p>Você envia as informações básicas e nós montamos uma primeira versão funcional do seu negócio. Você abre no celular, avalia visual e navegação, e só segue para fechamento se aprovar.</p>
+              <p>Você envia as informações básicas e montamos uma primeira versão funcional do seu negócio. Você abre no celular, avalia visual e navegação, e só segue para o fechamento se aprovar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-5" id="faq-btn-5">
+              <span>E se eu não gostar da prévia?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-5" role="region" aria-labelledby="faq-btn-5" hidden>
+              <p>Você nos diz o que mudar e ajustamos. Se mesmo assim não fizer sentido para você, tudo bem: não há cobrança e nenhum compromisso.</p>
             </div>
           </div>
 
@@ -411,20 +480,35 @@
               <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
             </button>
             <div class="faq-panel" id="faq-panel-4" role="region" aria-labelledby="faq-btn-4" hidden>
-              <p>Sim. Todo projeto é construído mobile-first, com botões confortáveis para o toque, imagens leves e navegação fluida em Android e iPhone antes de ir ao ar.</p>
+              <p>Sim. Todo projeto é construído mobile-first, com botões confortáveis para o toque, imagens leves e navegação testada em Android e iPhone antes de ir ao ar.</p>
+            </div>
+          </div>
+
+          <div class="faq-item">
+            <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-panel-6" id="faq-btn-6">
+              <span>Posso pedir alterações depois que o site estiver no ar?</span>
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
+            </button>
+            <div class="faq-panel" id="faq-panel-6" role="region" aria-labelledby="faq-btn-6" hidden>
+              <p>Pode. Trocas simples de texto, foto, preço ou horário são combinadas de forma rápida e com valor justo, sem contrato de fidelidade.</p>
             </div>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- Capítulo final: Formulário 3 passos -->
-    <section id="contato" class="section section-alt" aria-labelledby="contato-title">
-      <div class="container">
-        <header class="section-header reveal">
+    <!-- Contato: formulário 3 passos -->
+    <section id="contato" class="section contact-section" aria-labelledby="contato-title">
+      <div class="container contact-grid">
+        <header class="contact-intro reveal">
           <span class="eyebrow">Peça sua prévia</span>
-          <h2 id="contato-title" class="section-title">Orçamento rápido em 3 passos</h2>
-          <p class="section-subtitle">Leva menos de 1 minuto. No final você recebe o botão do WhatsApp com a mensagem já montada.</p>
+          <h2 id="contato-title" class="section-title">Veja seu site pronto antes de decidir</h2>
+          <p class="section-subtitle">Leva menos de 1 minuto. No final, você recebe o botão do WhatsApp com a mensagem já montada.</p>
+          <ul class="contact-points">
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Sem pagamento antecipado</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Resposta no mesmo dia útil</li>
+            <li><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m20 6-11 11-5-5"/></svg>Sem mensalidade obrigatória</li>
+          </ul>
         </header>
 
         <div class="lead-form-wrapper reveal">
@@ -560,25 +644,36 @@
     <div class="container footer-inner">
       <div class="footer-brand">
         <a href="#topo" class="brand" aria-label="Omen — Voltar ao topo">
-          <img src="./assets/logo-escuro.png" alt="Omen" class="logo-img" width="69" height="30">
+          <svg class="brand-mark" width="30" height="30" aria-hidden="true"><use href="#omen-mark"/></svg>
+          <span class="brand-word">OMEN</span>
         </a>
         <p class="footer-tagline">Sites rápidos e profissionais para negócios locais. Você vê a prévia antes de pagar.</p>
       </div>
       <nav class="footer-nav" aria-label="Links do rodapé">
         <a href="#demos" class="footer-link">Portfólio</a>
-        <a href="#servicos" class="footer-link">Serviços</a>
+        <a href="#servicos" class="footer-link">Pacotes</a>
         <a href="#como-funciona" class="footer-link">Processo</a>
         <a href="#faq" class="footer-link">FAQ</a>
-        <a href="https://www.instagram.com/omen_network/" class="footer-link" target="_blank" rel="noopener noreferrer">@omen_network</a>
+        <a href="https://www.instagram.com/omen_network/" class="footer-link footer-social" target="_blank" rel="noopener noreferrer">
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="2" y="2" width="20" height="20" rx="5"/><circle cx="12" cy="12" r="4"/><path d="M17.5 6.5h.01"/></svg>
+          @omen_network
+        </a>
       </nav>
-      <p class="footer-copy">© 2026 Omen. Todos os direitos reservados.</p>
+      <p class="footer-copy">© 2026 Omen Studio. Todos os direitos reservados.</p>
     </div>
   </footer>
 
+  <svg width="0" height="0" class="visually-hidden" aria-hidden="true" focusable="false">
+    <symbol id="wa-glyph" viewBox="0 0 24 24">
+      <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 0 1-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 0 1 2.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0 0 12.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 0 0 5.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 0 0-3.48-8.413Z"/>
+    </symbol>
+  </svg>
+
   <a href="#contato" class="whatsapp-float" aria-label="Pedir orçamento no WhatsApp">
-    <svg width="26" height="26" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.454.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.611-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.263.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 0 1-5.031-1.378 9.86 9.86 0 0 1-.37-.377 10.47 10.47 0 0 1-.297-.222C8.167 18.896 5.833 16.43 4.249 13.33a9.925 9.925 0 0 1 0-1.417 9.79 9.79 0 0 1 5.03-1.377 9.9 9.9 0 0 1 1.377-.297 11.26 11.26 0 0 1 1.758.074c.372.15.743.373 1.041.607.725.568 1.478 1.489 1.758 2.06.199.372.199.744 0 1.116-.198.373-.745 1.421-1.758 2.06-.3.233-.67.456-1.04.606-.272.075-.725.075-1.516.075zm0 0"/></svg>
+    <svg width="28" height="28" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><use href="#wa-glyph"/></svg>
   </a>
 
+  <script src="./dots-bg.js" defer></script>
   <script src="./app.js" defer></script>
 </body>
 </html>
